@@ -4,6 +4,7 @@
 """
 import json
 import os
+from html import escape
 import re
 import shutil
 import sqlite3
@@ -15,6 +16,8 @@ from pathlib import Path
 
 import pandas as pd
 import streamlit as st
+
+import glass
 
 HERE = Path(__file__).resolve().parent
 OLD_DB = HERE.parent / "study_planner.db"
@@ -411,6 +414,7 @@ def time_to_min(s):
 st.set_page_config(page_title="CS Degree Planner 2567", page_icon="static/icon.png", layout="wide")
 DARK = st.context.theme.type == "dark"
 st.logo("static/logo_dark.png" if DARK else "static/logo_light.png", size="large", icon_image="static/icon.png")
+st.html(glass.css(DARK))
 init_db()
 
 
@@ -494,8 +498,18 @@ if OLD_DB.exists():
             st.caption("ไม่พบข้อมูลในแอปเดิม")
 
 if not student:
-    st.title("CS Degree Planner 2567")
-    st.info("👈 สร้างโปรไฟล์ หรือ นำเข้าข้อมูลจากแอปเดิมที่แถบด้านซ้ายเพื่อเริ่มต้น")
+    st.space("large")
+    _, mid, _ = st.columns([1, 1.4, 1])
+    with mid, st.container(key="glass_hero"):
+        st.html('<div style="display:flex;gap:14px;align-items:center"><img src="app/static/icon.png" width="52" style="border-radius:14px">'
+                '<div><div style="font-weight:700;font-size:1.15rem">CS Degree Planner 2567</div>'
+                '<div style="opacity:.65">วางแผนเรียนจบ วิทยาการคอมพิวเตอร์ ม.กรุงเทพ · 136 หน่วยกิต</div></div></div>')
+        st.space("small")
+        for icon, text in [(":material/person_add:", "**สร้างโปรไฟล์** ที่แถบด้านซ้าย เลือกรุ่นและแผน (ปกติ/สหกิจ)"),
+                           (":material/edit_note:", "**ใส่เกรด** วิชาที่เรียนแล้ว ระบบตรวจหน่วยกิตตามหมวดให้"),
+                           (":material/calendar_month:", "**ดูแผน 4 ปี ตารางเรียน** และคำนวณเกรดที่ต้องได้")]:
+            st.markdown(f"{icon} {text}")
+        st.caption(":material/folder_open: มีไฟล์ .json จากแอปนี้อยู่แล้ว? เปิดได้ที่ **เปิดไฟล์แผนที่บันทึกไว้** ด้านซ้าย")
     st.stop()
 
 prof = profiles.set_index("name").loc[student]
@@ -557,8 +571,11 @@ if not df.empty:
         if not ok:
             plan_warn[r["id"]] = "ต้องเรียน " + ", ".join(fmt_code(m) for m in missing) + " ก่อน"
 
-st.title(student)
-st.caption(f"{CUR['title']} · {CUR['faculty']}")
+_ini = escape(student.split()[0].lstrip("เแโใไ")[:1] if "฀" <= student[:1] <= "๿"
+               else "".join(w[0] for w in student.split()[:2]).upper())
+st.html(f'<div style="display:flex;gap:16px;align-items:center;margin:4px 0 10px">{glass.avatar(_ini, 56, "#2563eb")}'
+        f'<div><div style="font-size:2rem;font-weight:700;line-height:1.2">{escape(student)}</div>'
+        f'<div style="opacity:.65">{escape(CUR["title"])} · {escape(CUR["faculty"])}</div></div></div>')
 
 tabs = st.tabs([":material/dashboard: ภาพรวม", ":material/map: แผน 4 ปี", ":material/edit_note: บันทึก/แก้ไขวิชา",
                 ":material/menu_book: รายวิชาในหลักสูตร", ":material/calendar_month: ตารางเรียน",

@@ -1,16 +1,21 @@
-<img src="static/icon.png" width="72" align="left" style="margin-right:12px">
+<p align="center"><img src="static/logo_light.png" width="340" alt="CS Planner 67"></p>
 
-# CS Degree Planner 2567: Study & Schedule Planner
+<p align="center"><b>วางแผนการเรียน 4 ปี เช็กหน่วยกิต และจัดตารางเรียน</b><br>
+สำหรับนักศึกษาวิทยาการคอมพิวเตอร์ ม.กรุงเทพ หลักสูตร 2567 (CS67)<br>
+<sub>A 4-year study planner, credit audit and weekly timetable for Computer Science at Bangkok University (curriculum 2567)</sub></p>
 
-**วางแผนการเรียน 4 ปี เช็กหน่วยกิต และจัดตารางเรียน สำหรับนักศึกษาวิทยาการคอมพิวเตอร์ ม.กรุงเทพ หลักสูตร 2567 (CS67)**
-A 4-year study planner, credit audit and weekly timetable for Computer Science students at Bangkok University (curriculum 2567).
+<p align="center">
+<a href="https://github.com/Sattawatyu/Study-and-Schedule-Planner-CS67/actions"><img src="https://github.com/Sattawatyu/Study-and-Schedule-Planner-CS67/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+<img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white" alt="Python">
+<img src="https://img.shields.io/badge/รายวิชา-81-2563eb" alt="Courses">
+<img src="https://img.shields.io/badge/หลักสูตร-136%20หน่วยกิต-2563eb" alt="Credits">
+</p>
 
-[![Open app](https://img.shields.io/badge/เปิดแอป-Streamlit-FF4B4B?logo=streamlit&logoColor=white)](https://study-and-schedule-planner-cs67-7krmsj65ybtjwjr6uszweu.streamlit.app/)
-![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
-![Courses](https://img.shields.io/badge/รายวิชา-81-2a78d6)
-![Credits](https://img.shields.io/badge/หลักสูตร-136%20หน่วยกิต-2a78d6)
+| หน้าแรก | ภาพรวม |
+|---|---|
+| ![](docs/images/cs_welcome.png) | ![](docs/images/cs_overview.png) |
 
-![ภาพรวม](docs/images/cs_overview.png)
+> อยากใช้กับมหาวิทยาลัย/สาขาอื่น ดู [**StudyPath**](https://github.com/Sattawatyu/Universal-Study-Planner-for-University-in-thai-): อัปโหลด PDF หลักสูตรได้ทุกที่ สแกนตารางเรียนจากรูปได้
 
 ## ทำอะไรได้บ้าง
 
@@ -22,7 +27,7 @@ A 4-year study planner, credit audit and weekly timetable for Computer Science s
 | 📚 **รายวิชาในหลักสูตร** | ค้นหาได้ 81 วิชา พร้อมคำอธิบายรายวิชาไทย/อังกฤษ และบอกว่าแต่ละวิชาปลดล็อกวิชาไหนต่อ |
 | 🗓️ **ตารางเรียน** | ใส่วัน เวลา ห้อง แล้วดูเป็นตารางรายสัปดาห์ เตือนเมื่อเวลาเรียนชนกัน |
 | 🧮 **คำนวณเกรด** | ลองใส่เกรดที่คาดว่าจะได้เทอมนี้ แล้วดูว่า GPAX จะเป็นเท่าไหร่ และต้องได้เท่าไหร่ถึงจะถึงเป้า |
-| 🌙 **โหมดมืด** | เปลี่ยนตามเครื่อง หรือเลือกเองที่ ⋮ → Settings |
+| 🪟 **หน้าตาแบบ glass · โหมดมืด** | พื้นหลังสีเบลอ การ์ดใสขอบโค้ง โหมดมืดเปลี่ยนตามเครื่อง หรือเลือกเองที่ ⋮ → Settings |
 | 💾 **บันทึกเป็นไฟล์** | ดาวน์โหลดแผนเป็นไฟล์ `.json` แล้วเปิดกลับมาใช้ต่อได้ทุกเมื่อ |
 
 | แผน 4 ปี | ตารางเรียน | คำนวณเกรด |
