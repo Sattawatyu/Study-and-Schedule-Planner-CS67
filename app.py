@@ -5,6 +5,7 @@
 import json
 import os
 import re
+import shutil
 import sqlite3
 import tempfile
 import uuid
@@ -64,6 +65,11 @@ def unlocks(code: str):
 
 
 # ============================================================ ฐานข้อมูล
+_DOCS = Path.home() / "Documents"
+# Fixed place on this computer (Documents/StudyPlanner), wherever the app is started from.
+LOCAL_DB = (_DOCS if _DOCS.is_dir() else Path.home()) / "StudyPlanner" / "cs_degree_planner_2567.db"
+
+
 def db_path() -> Path:
     if os.environ.get("CS_PLANNER_DB"):
         return Path(os.environ["CS_PLANNER_DB"])
@@ -71,7 +77,12 @@ def db_path() -> Path:
         if "_db_file" not in st.session_state:
             st.session_state["_db_file"] = str(Path(tempfile.gettempdir()) / f"cs_planner_{uuid.uuid4().hex}.db")
         return Path(st.session_state["_db_file"])
-    return HERE / "study_planner_cs.db"
+    if not LOCAL_DB.exists():
+        LOCAL_DB.parent.mkdir(parents=True, exist_ok=True)
+        old = HERE / "study_planner_cs.db"                 # earlier versions kept the file next to the app
+        if old.exists():
+            shutil.copy2(old, LOCAL_DB)
+    return LOCAL_DB
 
 
 def db():
@@ -446,6 +457,12 @@ with st.sidebar.expander("📂 เปิดไฟล์แผนที่บั�
             st.rerun()
         except (ValueError, KeyError, json.JSONDecodeError) as err:
             st.error(f"เปิดไฟล์ไม่ได้: {err}")
+
+if not ON_CLOUD and not os.environ.get("CS_PLANNER_DB"):
+    st.sidebar.caption("📁 ข้อมูลบันทึกอัตโนมัติที่")
+    st.sidebar.code(str(LOCAL_DB), language=None, wrap_lines=True)
+    if os.name == "nt" and st.sidebar.button("เปิดโฟลเดอร์ข้อมูล", width="stretch"):
+        os.startfile(LOCAL_DB.parent)
 
 if ON_CLOUD:
     st.sidebar.info("🔒 ข้อมูลของคุณแยกจากผู้ใช้คนอื่น และอยู่แค่ในหน้าเว็บนี้ "
