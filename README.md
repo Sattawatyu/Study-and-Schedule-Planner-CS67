@@ -1,4 +1,6 @@
-# 🎓 CS Degree Planner 2567: Study & Schedule Planner
+<img src="static/icon.png" width="72" align="left" style="margin-right:12px">
+
+# CS Degree Planner 2567: Study & Schedule Planner
 
 **วางแผนการเรียน 4 ปี เช็กหน่วยกิต และจัดตารางเรียน สำหรับนักศึกษาวิทยาการคอมพิวเตอร์ ม.กรุงเทพ หลักสูตร 2567 (CS67)**
 A 4-year study planner, credit audit and weekly timetable for Computer Science students at Bangkok University (curriculum 2567).
@@ -20,11 +22,14 @@ A 4-year study planner, credit audit and weekly timetable for Computer Science s
 | 📚 **รายวิชาในหลักสูตร** | ค้นหาได้ 81 วิชา พร้อมคำอธิบายรายวิชาไทย/อังกฤษ และบอกว่าแต่ละวิชาปลดล็อกวิชาไหนต่อ |
 | 🗓️ **ตารางเรียน** | ใส่วัน เวลา ห้อง แล้วดูเป็นตารางรายสัปดาห์ เตือนเมื่อเวลาเรียนชนกัน |
 | 🧮 **คำนวณเกรด** | ลองใส่เกรดที่คาดว่าจะได้เทอมนี้ แล้วดูว่า GPAX จะเป็นเท่าไหร่ และต้องได้เท่าไหร่ถึงจะถึงเป้า |
+| 🌙 **โหมดมืด** | เปลี่ยนตามเครื่อง หรือเลือกเองที่ ⋮ → Settings |
 | 💾 **บันทึกเป็นไฟล์** | ดาวน์โหลดแผนเป็นไฟล์ `.json` แล้วเปิดกลับมาใช้ต่อได้ทุกเมื่อ |
 
 | แผน 4 ปี | ตารางเรียน | คำนวณเกรด |
 |---|---|---|
 | ![](docs/images/cs_map.png) | ![](docs/images/cs_timetable.png) | ![](docs/images/cs_whatif.png) |
+
+![โหมดมืด](docs/images/cs_dark.png)
 
 ## วิธีใช้
 

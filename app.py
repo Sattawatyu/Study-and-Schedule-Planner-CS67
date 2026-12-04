@@ -22,7 +22,7 @@ OLD_DB = HERE.parent / "study_planner.db"
 # browser session gets its own database there. Locally the data is kept in study_planner_cs.db.
 ON_CLOUD = str(HERE).startswith("/mount/src") or os.environ.get("PLANNER_SESSION_DB") == "1"
 
-ACCENT = "#2a78d6"
+ACCENT = "#2563eb"
 GRADE_POINTS = {"A": 4.0, "B+": 3.5, "B": 3.0, "C+": 2.5, "C": 2.0, "D+": 1.5, "D": 1.0, "F": 0.0}
 GRADES = ["-", "A", "B+", "B", "C+", "C", "D+", "D", "F", "S", "U", "W", "I"]
 PASS_GRADES = {"A", "B+", "B", "C+", "C", "D+", "D", "S"}
@@ -339,7 +339,7 @@ def import_profile(raw: bytes, new_name=None) -> str:
 STATUS_STYLE = {
     "passed": ("✅", "ผ่านแล้ว", "#1b7f3b", "rgba(27,127,59,.10)"),
     "failed": ("❌", "ไม่ผ่าน", "#c62828", "rgba(198,40,40,.10)"),
-    "progress": ("📘", "กำลังเรียน", ACCENT, "rgba(42,120,214,.10)"),
+    "progress": ("📘", "กำลังเรียน", ACCENT, "rgba(37,99,235,.10)"),
     "plan": ("🗓️", "วางแผน", "#6b6a66", "rgba(120,120,120,.10)"),
     "none": ("⬜", "ยังไม่ได้ลง", "#6b6a66", "transparent"),
 }
@@ -394,7 +394,7 @@ def course_card(code, df):
     if nxt:
         st.caption("🔓 ผ่านวิชานี้แล้วจะลงวิชาเหล่านี้ได้: " + ", ".join(fmt_code(x) for x in nxt))
     if c["desc_th"] or c["desc_en"]:
-        with st.expander("📖 คำอธิบายรายวิชา"):
+        with st.expander("คำอธิบายรายวิชา", icon=":material/description:"):
             if c["desc_th"]:
                 st.write(c["desc_th"])
             if c["desc_en"]:
@@ -408,16 +408,14 @@ def time_to_min(s):
 
 
 # ============================================================ เริ่มแอป
-st.set_page_config(page_title="CS Degree Planner 2567", page_icon="🎓", layout="wide")
+st.set_page_config(page_title="CS Degree Planner 2567", page_icon="static/icon.png", layout="wide")
+DARK = st.context.theme.type == "dark"
+st.logo("static/logo_dark.png" if DARK else "static/logo_light.png", size="large", icon_image="static/icon.png")
 init_db()
 
-st.markdown("""<style>
-.block-container{padding-top:1.6rem}
-div[data-testid="stMetricValue"]{font-size:1.7rem}
-</style>""", unsafe_allow_html=True)
 
 # ---------------- Sidebar: โปรไฟล์ ----------------
-st.sidebar.title("🎓 CS Degree Planner")
+
 st.sidebar.caption("หลักสูตรวิทยาการคอมพิวเตอร์ ปีการศึกษา 2567 · 136 หน่วยกิต")
 profiles = get_profiles()
 names = profiles["name"].tolist()
@@ -427,7 +425,7 @@ if "profile" in st.session_state and st.session_state.profile not in names:
     del st.session_state["profile"]
 student = st.sidebar.selectbox("โปรไฟล์", names, key="profile") if names else None
 
-with st.sidebar.expander("➕ สร้างโปรไฟล์ใหม่", expanded=not names):
+with st.sidebar.expander("สร้างโปรไฟล์ใหม่", expanded=not names, icon=":material/person_add:"):
     with st.form("new_profile", clear_on_submit=True):
         nm = st.text_input("ชื่อ")
         this_year = datetime.now().year + 543
@@ -449,7 +447,7 @@ with st.sidebar.expander("➕ สร้างโปรไฟล์ใหม่",
                 st.session_state["_goto"] = nm
                 st.rerun()
 
-with st.sidebar.expander("📂 เปิดไฟล์แผนที่บันทึกไว้", expanded=not names and ON_CLOUD):
+with st.sidebar.expander("เปิดไฟล์แผนที่บันทึกไว้", expanded=not names and ON_CLOUD, icon=":material/folder_open:"):
     up = st.file_uploader("ไฟล์ .json ที่ดาวน์โหลดจากแอปนี้", type=["json"], key="restore_file")
     if up is not None and st.button("เปิดแผนนี้", type="primary", width="stretch"):
         try:
@@ -459,9 +457,9 @@ with st.sidebar.expander("📂 เปิดไฟล์แผนที่บั�
             st.error(f"เปิดไฟล์ไม่ได้: {err}")
 
 if not ON_CLOUD and not os.environ.get("CS_PLANNER_DB"):
-    st.sidebar.caption("📁 ข้อมูลบันทึกอัตโนมัติที่")
+    st.sidebar.caption(":material/save: ข้อมูลบันทึกอัตโนมัติที่")
     st.sidebar.code(str(LOCAL_DB), language=None, wrap_lines=True)
-    if os.name == "nt" and st.sidebar.button("เปิดโฟลเดอร์ข้อมูล", width="stretch"):
+    if os.name == "nt" and st.sidebar.button("เปิดโฟลเดอร์ข้อมูล", width="stretch", icon=":material/folder:", type="tertiary"):
         os.startfile(LOCAL_DB.parent)
 
 if ON_CLOUD:
@@ -469,7 +467,7 @@ if ON_CLOUD:
                     "กด **💾 ดาวน์โหลดแผน** เก็บไว้ แล้วเปิดไฟล์ได้ในครั้งต่อไป")
 
 if OLD_DB.exists():
-    with st.sidebar.expander("📥 นำเข้าข้อมูลจากแอปเดิม"):
+    with st.sidebar.expander("นำเข้าข้อมูลจากแอปเดิม", icon=":material/move_to_inbox:"):
         with closing(sqlite3.connect(OLD_DB)) as old:
             old_names = [r[0] for r in old.execute("SELECT DISTINCT student_name FROM study_plans")]
         if old_names:
@@ -496,12 +494,12 @@ if OLD_DB.exists():
             st.caption("ไม่พบข้อมูลในแอปเดิม")
 
 if not student:
-    st.title("🎓 CS Degree Planner 2567")
+    st.title("CS Degree Planner 2567")
     st.info("👈 สร้างโปรไฟล์ หรือ นำเข้าข้อมูลจากแอปเดิมที่แถบด้านซ้ายเพื่อเริ่มต้น")
     st.stop()
 
 prof = profiles.set_index("name").loc[student]
-with st.sidebar.expander("⚙️ ตั้งค่าโปรไฟล์"):
+with st.sidebar.expander("ตั้งค่าโปรไฟล์", icon=":material/settings:"):
     with st.form("edit_profile"):
         rn = st.text_input("ชื่อ", value=student)
         ey3 = st.number_input("ปีที่เข้า (พ.ศ.)", 2560, 2580, int(prof["entry_year"]))
@@ -529,7 +527,7 @@ with st.sidebar.expander("⚙️ ตั้งค่าโปรไฟล์"):
         run("DELETE FROM profiles WHERE name=?", (student,))
         st.rerun()
 
-st.sidebar.download_button("💾 ดาวน์โหลดแผน (.json)", export_profile(student), type="primary",
+st.sidebar.download_button("ดาวน์โหลดแผน (.json)", export_profile(student), type="primary", icon=":material/download:",
                            file_name=f"cs-plan-{student}-{datetime.now():%Y%m%d}.json", mime="application/json",
                            width="stretch")
 
@@ -559,21 +557,26 @@ if not df.empty:
         if not ok:
             plan_warn[r["id"]] = "ต้องเรียน " + ", ".join(fmt_code(m) for m in missing) + " ก่อน"
 
-st.title(f"🎓 {student}")
+st.title(student)
 st.caption(f"{CUR['title']} · {CUR['faculty']}")
 
-tabs = st.tabs(["📊 ภาพรวม", "🗺️ แผน 4 ปี", "📝 บันทึก/แก้ไขวิชา", "📚 รายวิชาในหลักสูตร",
-                "🗓️ ตารางเรียน", "🧮 คำนวณเกรด"])
+tabs = st.tabs([":material/dashboard: ภาพรวม", ":material/map: แผน 4 ปี", ":material/edit_note: บันทึก/แก้ไขวิชา",
+                ":material/menu_book: รายวิชาในหลักสูตร", ":material/calendar_month: ตารางเรียน",
+                ":material/calculate: คำนวณเกรด"])
 
 # ============================================================ TAB 1: ภาพรวม
 with tabs[0]:
-    m = st.columns(4)
-    m[0].metric("GPAX", f"{gpax:.2f}", help=f"จาก {gpax_cr} หน่วยกิตที่มีเกรด")
-    m[1].metric("หน่วยกิตที่ผ่าน (นับเข้าหลักสูตร)", f"{earned_total} / {CUR['total_credits']}")
-    m[2].metric("กำลังเรียน", f"{in_progress_cr} นก.")
-    m[3].metric("ถ้าเรียนตามแผนทั้งหมด", f"{proj_total} / {CUR['total_credits']}",
-                delta=None if proj_total >= CUR["total_credits"] else f"ขาด {CUR['total_credits'] - proj_total}",
-                delta_color="inverse")
+    with st.container(horizontal=True):
+        st.metric("GPAX", f"{gpax:.2f}", help=f"จาก {gpax_cr} หน่วยกิตที่มีเกรด", border=True, height="stretch",
+                  delta=f"เป้า {float(prof['target_gpax'] or 3.25):.2f}", delta_color="off", delta_arrow="off")
+        st.metric("หน่วยกิตที่ผ่าน", f"{earned_total} / {CUR['total_credits']}", border=True, height="stretch",
+                  delta="นับเฉพาะที่เข้าหลักสูตร", delta_color="off", delta_arrow="off")
+        st.metric("กำลังเรียน", f"{in_progress_cr} นก.", border=True, height="stretch",
+                  delta=f"{int((df['status'] == 'กำลังเรียน').sum()) if not df.empty else 0} วิชา",
+                  delta_color="off", delta_arrow="off")
+        st.metric("ถ้าเรียนตามแผนทั้งหมด", f"{proj_total} / {CUR['total_credits']}", border=True, height="stretch",
+                  delta="ครบหลักสูตร" if proj_total >= CUR["total_credits"] else f"ขาด {CUR['total_credits'] - proj_total}",
+                  delta_color="normal" if proj_total >= CUR["total_credits"] else "inverse", delta_arrow="off")
     st.progress(min(earned_total / CUR["total_credits"], 1.0),
                 text=f"ความคืบหน้า {earned_total / CUR['total_credits'] * 100:.0f}%")
 
@@ -632,7 +635,7 @@ with tabs[0]:
             st.line_chart(chart_df, color=ACCENT, x_label="ปีการศึกษา/เทอม", y_label="GPAX สะสม", height=230)
             st.dataframe(tdf.drop(columns="sort"), hide_index=True, width="stretch")
 
-        st.subheader("⚠️ สิ่งที่ควรตรวจในแผน")
+        st.subheader("สิ่งที่ควรตรวจในแผน")
         issues = []
         for rid, w in plan_warn.items():
             r = df[df["id"] == rid].iloc[0]
@@ -680,7 +683,7 @@ with tabs[1]:
                                     unsafe_allow_html=True)
 
         st.divider()
-        st.subheader("🔁 เลือกวิชาแทนช่องที่ยังไม่ได้เลือก / ย้ายเทอม")
+        st.subheader("เลือกวิชาแทนช่องที่ยังไม่ได้เลือก / ย้ายเทอม")
         ph = df[df["placeholder"] == 1]
         c1, c2 = st.columns(2)
         with c1:
@@ -734,7 +737,7 @@ with tabs[1]:
 with tabs[2]:
     a, b = st.columns([1, 1.6])
     with a:
-        st.subheader("➕ เพิ่มวิชา")
+        st.subheader("เพิ่มวิชา")
         mode = st.segmented_control("ประเภท", ["วิชาในหลักสูตร", "วิชาเลือกเสรี/วิชานอกหลักสูตร"],
                                     default="วิชาในหลักสูตร")
         if mode == "วิชาในหลักสูตร":
@@ -803,7 +806,7 @@ with tabs[2]:
                         st.rerun()
 
     with b:
-        st.subheader("✏️ รายการทั้งหมด (แก้ไขในตารางได้เลย)")
+        st.subheader("รายการทั้งหมด (แก้ไขในตารางได้เลย)")
         if df.empty:
             st.info("ยังไม่มีข้อมูล")
         else:
@@ -853,7 +856,7 @@ with tabs[2]:
                         changed += 1
                 st.toast(f"แก้ไข {changed} · ลบ {deleted} รายการ", icon="💾")
                 st.rerun()
-            s2.download_button("⬇️ สำรองข้อมูล (CSV)", df.drop(columns="sort").to_csv(index=False).encode("utf-8-sig"),
+            s2.download_button("สำรองข้อมูล (CSV)", df.drop(columns="sort").to_csv(index=False).encode("utf-8-sig"),
                                file_name=f"degree_plan_{student}.csv", mime="text/csv", width="stretch")
             st.caption("เปลี่ยนสถานะจาก 'วางแผน' เป็น 'เรียนแล้ว' แล้วเลือกเกรดได้ในตารางเลย · ติ๊ก 🗑️ แล้วกดบันทึกเพื่อลบ")
 
@@ -1017,7 +1020,7 @@ with tabs[4]:
 with tabs[5]:
     a, b = st.columns(2)
     with a:
-        st.subheader("🔮 ถ้าเทอมนี้ได้เกรดแบบนี้…")
+        st.subheader("ถ้าเทอมนี้ได้เกรดแบบนี้…")
         cand = df[(df["status"] != "เรียนแล้ว") & (df["placeholder"] == 0)] if not df.empty else df
         if cand.empty:
             st.info("ไม่มีวิชาที่กำลังเรียน/วางแผน")
@@ -1039,7 +1042,7 @@ with tabs[5]:
                 st.metric("GPA เฉพาะวิชาที่จำลอง", f"{sim_pts / sim_cr:.2f}")
                 st.metric("GPAX ใหม่", f"{new_gpax:.2f}", delta=f"{new_gpax - gpax:+.2f}")
     with b:
-        st.subheader("🎯 ต้องได้เฉลี่ยเท่าไหร่ถึงจะถึงเป้า")
+        st.subheader("ต้องได้เฉลี่ยเท่าไหร่ถึงจะถึงเป้า")
         target = st.number_input("เป้าหมาย GPAX", 1.0, 4.0, float(prof["target_gpax"] or 3.25), 0.05)
         remaining_default = max(CUR["total_credits"] - gpax_cr, 0)
         rem = st.number_input("หน่วยกิตที่เหลือที่จะมีเกรด", 0, 200, int(remaining_default),
