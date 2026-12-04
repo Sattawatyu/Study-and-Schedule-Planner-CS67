@@ -1,0 +1,2420 @@
+{
+ "title": "หลักสูตรวิทยาศาสตรบัณฑิต สาขาวิชาวิทยาการคอมพิวเตอร์ ปีการศึกษา 2567",
+ "faculty": "คณะเทคโนโลยีสารสนเทศและนวัตกรรม มหาวิทยาลัยกรุงเทพ",
+ "total_credits": 136,
+ "requirements": [
+  {
+   "key": "GE",
+   "label": "หมวดวิชาศึกษาทั่วไป",
+   "credits": 30,
+   "subs": [
+    [
+     "กลุ่มวิชาภาษาอังกฤษ",
+     9
+    ],
+    [
+     "กลุ่มวิชาบูรณาการทักษะวิชาชีพ",
+     21
+    ]
+   ]
+  },
+  {
+   "key": "CORE",
+   "label": "กลุ่มวิชาแกน",
+   "credits": 12,
+   "subs": []
+  },
+  {
+   "key": "REQ",
+   "label": "กลุ่มวิชาเฉพาะด้าน-บังคับ",
+   "credits": 70,
+   "subs": [
+    [
+     "กลุ่มประเด็นด้านองค์กรและระบบสารสนเทศ",
+     9
+    ],
+    [
+     "กลุ่มเทคโนโลยีเพื่องานประยุกต์",
+     10
+    ],
+    [
+     "กลุ่มเทคโนโลยีและวิธีการทางซอฟต์แวร์",
+     24
+    ],
+    [
+     "กลุ่มโครงสร้างพื้นฐานของระบบ",
+     21
+    ],
+    [
+     "กลุ่มฮาร์ดแวร์และสถาปัตยกรรมคอมพิวเตอร์",
+     6
+    ]
+   ]
+  },
+  {
+   "key": "ELEC",
+   "label": "กลุ่มวิชาเฉพาะด้าน-เลือก",
+   "credits": 18,
+   "subs": []
+  },
+  {
+   "key": "FREE",
+   "label": "หมวดวิชาเลือกเสรี",
+   "credits": 6,
+   "subs": []
+  }
+ ],
+ "courses": [
+  {
+   "code": "EN101",
+   "name": "Everyday English",
+   "credits": 3,
+   "prereq": "",
+   "group": "GE",
+   "subgroup": "กลุ่มวิชาภาษาอังกฤษ",
+   "name_th": "ภาษาอังกฤษในชีวิตประจำวัน",
+   "hours": "2-2-6",
+   "desc_th": "ฝึกฝนการใช้โครงสร้างพื้นฐานและสำนวนภาษาอังกฤษที่ใช้ในชีวิตประจำวัน ประกอบด้วยการพูดแนะนำตนเองและให้ข้อมูลส่วนตัว การบรรยายบุคลิกลักษณะ การพูดถึงเรื่องที่สนใจ เรื่องที่เป็นความชอบและแรงผลักดันส่วนตัวของแต่ละคน รวมถึงการแสดงความคิดเห็นในเรื่องทั่วไป อีกทั้งพั ฒนาทักษะการพูด การฟัง การอ่าน และการเขียนด้วยวิธีเชิงบูรณาการ",
+   "desc_en": "Practice basic language structures and everyday expressions, including how to give informative self -introduction, describe personality, talk about interests and personal passions, as well as how to express opinions about general issues. Enhance language s kills- speaking, listening, reading, and writing-through integrated methods."
+  },
+  {
+   "code": "EN102",
+   "name": "Social English",
+   "credits": 3,
+   "prereq": "",
+   "group": "GE",
+   "subgroup": "กลุ่มวิชาภาษาอังกฤษ",
+   "name_th": "ภาษาอังกฤษในบริบททางสังคม",
+   "hours": "2-2-6",
+   "desc_th": "ฝึกฝนการพูดและการเขียนประโยคและสำนวนที่ใช้เป็นประจำ เพื่อการมีปฏิสัมพันธ์ทางสังคม การแลกเปลี่ยนข้อมูล การเปรียบเทียบ และการอธิบายความคิดเกี่ยวกับเรื่องต่าง ๆ ในบริบททางสังคมและธุรกิจ โดยมุ่งเน้นการพัฒนาทักษะการอภิปรายและการนำเสนอ ด้วยเทคโนโลยีและความคิดสร้างสรรค์",
+   "desc_en": "Practice speaking and writing frequently used expressions for social interactions, exchanging information, making comparisons, and explaining ideas in social and business - related contexts, with emphasis on developing discussion and presentation skills alo ng with digital skills and creativity."
+  },
+  {
+   "code": "EN103",
+   "name": "Global English",
+   "credits": 3,
+   "prereq": "",
+   "group": "GE",
+   "subgroup": "กลุ่มวิชาภาษาอังกฤษ",
+   "name_th": "ภาษาอังกฤษในบริบทสากล",
+   "hours": "2-2-6",
+   "desc_th": "ฝึกฝนการบรรยายประสบการณ์โดยระบุรายละเอียดสนับสนุน และแสดงความคิดเห็นเกี่ยวกับชีวิตความเป็นอยู่ การทำงาน และประเด็นปัญหาในระดับสากล โดยมุ่งเน้นการพัฒนาทักษะการสื่อสารระหว่างวัฒนธรรม และการสื่อสารในโลกดิจิทัล ซึ่งสำคัญต่อการเป็นพลเมืองโลก",
+   "desc_en": "Intensive practice in portraying detailed experiences and expressing opinions about living and working situations, and discussing global issues, with concentration on intercultural communication skills and digital communication skills, which are vital to becoming global citizens."
+  },
+  {
+   "code": "GE101",
+   "name": "Thinking Skills for Lifelong Learning",
+   "credits": 3,
+   "prereq": "",
+   "group": "GE",
+   "subgroup": "กลุ่มวิชาบูรณาการทักษะวิชาชีพ",
+   "name_th": "ทักษะการคิดเพื่อการเรียนรู้ตลอดชีวิต",
+   "hours": "3-0-6",
+   "desc_th": "ศึกษาทฤษฎี หลักการของการคิด พัฒนาการคิดอย่างเป็นระบบ อาทิ การคิดเชิงวิพากษ์ การคิดสร้างสรรค์ การคิดวิเคราะห์ การคิดสังเคราะห์ การคิดแก้ปัญหา เป็นต้น รวมถึงการเชื่อมโยงความคิดและสามารถเลือกเครื่องมือความคิดที่เหมาะสมไปประยุกต์ใช้ในชีวิตประจำวัน การทำงานและก ารเรียนรู้ตลอดชีวิตได้อย่างมีประสิทธิภาพ",
+   "desc_en": "In this course, students will learn about theories and practical thinking tools such as critical thinking, creative and innovative thinking, analytical thinking, synthesis thinking and problem-solving thinking, including how to link and select appropriate thinking tools and effectively adapt to their daily life, professional undertakings and lifelong learning."
+  },
+  {
+   "code": "GE102",
+   "name": "Citizenship and Social Transformation",
+   "credits": 3,
+   "prereq": "",
+   "group": "GE",
+   "subgroup": "กลุ่มวิชาบูรณาการทักษะวิชาชีพ",
+   "name_th": "ความเป็นพลเมือง และการเปลี่ยนแปลงของสังคม",
+   "hours": "3-0-6",
+   "desc_th": "ศึกษาความหมาย คุณลักษณะ สิทธิ หน้าที่และเสรีภาพของความเป็นพลเมืองที่ดีในสังคมไทย สังคมโลกและสังคมอื่นที่มีในปัจจุบันและอนาคต เช่น สังคมดิจิทัล สังคมพหุวัฒนธรรม เป็นต้นเพื่อรู้เท่าทันการเปลี่ยนแปลงของสังคมต่างๆ รวมถึงเรียนรู้วิถีแห่งชีวิต สิ่งแวดล้อมที่ส่ งผลต่อสุขภาวะ 4 มิติคือ กาย ใจ สังคม และ ปัญญา เพื่อพร้อมปรับตัวอยู่ร่วมกับผู้อื่นในสังคมได้อย่างมีความสุขและไม่เบียดเบียนผู้อื่น",
+   "desc_en": "In this course, students will learn about definitions, attributes, rights, civic duties and freedom associated with citizenships and social transformation of Thailand and global communities in current times and in the future, such as digital society, mult icultural society. To be able to live peacefully and happily with others, it is important to understand evolving changes and learn about 4 dimensions of the environments affecting health, namely, body, mind, society and wisdom."
+  },
+  {
+   "code": "GE103",
+   "name": "Technology and Innovation for the Future",
+   "credits": 3,
+   "prereq": "",
+   "group": "GE",
+   "subgroup": "กลุ่มวิชาบูรณาการทักษะวิชาชีพ",
+   "name_th": "เทคโนโลยีและนวัตกรรมเพื่ออนาคต",
+   "hours": "3-0-6",
+   "desc_th": "ศึกษาบทบาท แนวคิด การรู้เท่าทัน รวมถึงการประยุกต์ใช้เทคโนโลยีและนวัตกรรมด้านต่างๆ ที่มุ่งเน้นการพัฒนาคุณภาพชีวิตในสังคมสมัยใหม่ ผลกระทบที่มีต่อการดำเนินชีวิต สังคม และเศรษฐกิจตลอดจนศึกษาการใช้ประโยชน์และการคุ้มครองทรัพย์สินทางปัญญาที่เกิดจากเทคโนโลยีและนวัตกรรม",
+   "desc_en": "In this course, students will learn about concepts and innovative technology and applications aiming to better a quality of life of people in a new society, including how technology and innovation affects our livelihood. The course also covers information on intellectual property protection as a result of technology and innovation."
+  },
+  {
+   "code": "GE104",
+   "name": "Aesthetics and Well-being for Life",
+   "credits": 3,
+   "prereq": "",
+   "group": "GE",
+   "subgroup": "กลุ่มวิชาบูรณาการทักษะวิชาชีพ",
+   "name_th": "สุนทรียภาพกับสุขภาวะเพื่อชีวิต",
+   "hours": "3-0-6",
+   "desc_th": "เรียนรู้การใช้ชีวิตอย่างมีคุณค่าจากงานศิลปะและกิจกรรมนันทนาการ เปิดมุมมองใหม่ในเรื่องสุนทรียภาพที่เกี่ยวข้องกับชีวิตและสังคมจากงานศิลปะต่างๆ และกีฬา ที่มีผลต่อการดำรงอยู่ของชีวิตสังคมและวัฒนธรรม",
+   "desc_en": "In this course, students will explore relevant theories and concepts of aesthetics related to life and society and learn to cultivate positive outlook and attitude and understanding of different forms of taste and beauty, which will enhance their percepti on of diversity and enable them to appreciate art, music, literature, images, films and other forms of art. Students will also learn how to depict their imagination via communicative design using images, colors, calligraphy and other related tools to crea te value -added identity and characteristics to services, products and media."
+  },
+  {
+   "code": "GE105",
+   "name": "Global Alliance and Emerging Issues",
+   "credits": 3,
+   "prereq": "",
+   "group": "GE",
+   "subgroup": "กลุ่มวิชาบูรณาการทักษะวิชาชีพ",
+   "name_th": "พันธมิตรทางสังคมและประเด็นเกิดใหม่ของโลก",
+   "hours": "3-0-6",
+   "desc_th": "ศึกษาการพัฒนาความร่วมมือระดับนานาชาติทางเศรษฐกิจและการเมืองที่ส่งผลกระทบต่อการเปลี่ยนแปลงทางสังคมและวัฒนธรรมในสังคมโลก เพื่อเข้าใจประเด็นสำคัญที่เกิดขึ้นใหม่ของประชาคมโลก",
+   "desc_en": "In this course, students will learn about international economic and political collaborations and developments affecting/constituting changes globally, in order to understand key global issues."
+  },
+  {
+   "code": "GE106",
+   "name": "Financial Literacy and Sustainable Development",
+   "credits": 3,
+   "prereq": "",
+   "group": "GE",
+   "subgroup": "กลุ่มวิชาบูรณาการทักษะวิชาชีพ",
+   "name_th": "ความรู้ทางการเงินและการพัฒนาอย่างยั่งยืน",
+   "hours": "3-0-6",
+   "desc_th": "ศึกษาการจัดการและตัดสินใจทางการเงินอย่างมีประสิทธิผล ทั้งการจัดการการเงินส่วนบุคคลและการลงทุน รวมทั้งการพัฒนาอย่างยั่งยืน โดยมุ่งเน้นการบูรณาการองค์ความรู้ที่สอดคล้องกับบริบทพื้นที่ ชุมชน และสังคมเป็นสำคัญ เพื่อให้เห็นถึงปัญหาและแนวทางการแก้ไขอย่างเป็นรูปธรรม",
+   "desc_en": "In this course, students will learn about management and effective financial decision making, including personal finance management and sustainable development and personal finance literacy, with special attention on integrated knowledge for local community and society, in order to highlight key issues and offer practical solutions."
+  },
+  {
+   "code": "GE107",
+   "name": "Entrepreneurial Spirit and Leadership Skills",
+   "credits": 3,
+   "prereq": "",
+   "group": "GE",
+   "subgroup": "กลุ่มวิชาบูรณาการทักษะวิชาชีพ",
+   "name_th": "จิตวิญญาณความเป็นผู้ประกอบการและทักษะการเป็นผู้นำ",
+   "hours": "3-0-6",
+   "desc_th": "ศึกษาและพัฒนาคุณลักษณะที่สำคัญในการสร้างจิตวิญญาณการเป็นผู้ประกอบการ โดยเน้นการคิดแบบเจ้าของ ประกอบด้วยการมีความคิดสร้างสรรค์ และการแสวงหาโอกาสในการเริ่มและดำเนินกิจการอย่างมีคุณธรรมและจริยธรรม มีภาวะผู้นำที่สามารถนำและทำงานเป็นทีมได้อย่างมีประสิทธิผล รอบรู้และกล้าตัดสินใจทันต่อเหตุการณ์",
+   "desc_en": "In this course, students will study and develop important characteristics of entrepreneurial mindset, with an emphasis on a combination of creativity and entrepreneurship and explore entrepreneurial opportunities while learning about business best practic e and ethics including leadership skills and qualities, effective leadership characteristics which will enable them to effectively work as a team and be able to make well-informed decision when required."
+  },
+  {
+   "code": "CS101",
+   "name": "Fundamental Theorem of Calculus",
+   "credits": 3,
+   "prereq": "",
+   "group": "CORE",
+   "subgroup": "กลุ่มวิชาแกน",
+   "name_th": "ทฤษฎีเบื้องต้นทางแคลคูลัส",
+   "hours": "3-0-6",
+   "desc_th": "ฟังก์ชันพีชคณิต ลิมิตและความต่อเนื่อง การหาค่าอนุพันธ์ อนุพันธ์เชนรูล อนุพันธ์อันดับสูงเส้นตรงและภาคตัดกรวย อินทิเกรชัน การหาพื้นที่ อินเดฟฟินิทอินทิกรัล เดฟฟินิทอินทิกรัล การดิฟเฟอเรนชิเอท และการอินทิเกรททรานเซนเดนตัลฟังก์ชัน เมตริกซ์ ดีเทอร์มีแนนท์ และสมการเชิงเส้น",
+   "desc_en": "Algebraic functions. Limits and continuity. Differentiation: derivatives, chain rule, higher derivatives. Analytic geometry: straight lines, conic sections. Integration: areas, indefinite integral, definite integral. Differentiation and integration of transcendental functions. Matrices: determinants and linear equations."
+  },
+  {
+   "code": "CS250",
+   "name": "Discrete Structures",
+   "credits": 3,
+   "prereq": "CS311",
+   "group": "CORE",
+   "subgroup": "กลุ่มวิชาแกน",
+   "name_th": "โครงสร้างไม่ต่อเนื่อง",
+   "hours": "3-0-6",
+   "desc_th": "ตรรกศาสตร์ ทฤษฎีเซต ความสัมพันธ์ ฟังก์ชัน ทฤษฎีและการพิสูจน์ ระบบพีชคณิต พีชคณิตบูลีน เซมิกรุ๊ป กรุ๊ป ทฤษฎีกราฟ กราฟแบบระบุทิศทาง กราฟแบบไม่ระบุทิศทาง ต้นไม้ ปัญหาทางเดินของกราฟแบบระบุทิศทาง วงจรเชิงวิธีผสม",
+   "desc_en": "Logic. Set theory. Relation. Function. Theorem and proof. Algebraic systems. Boolean algebra. Semi -group. Group. Graph theory. Directed graph. Undirected graph. Trees. Path problem in digraph. Combinational circuits."
+  },
+  {
+   "code": "IT494",
+   "name": "Legal and Ethical Aspects of Information Technology",
+   "credits": 3,
+   "prereq": "",
+   "group": "CORE",
+   "subgroup": "กลุ่มวิชาแกน",
+   "name_th": "กฎหมายและจริยธรรมด้านเทคโนโลยีสารสนเทศ",
+   "hours": "3-0-6",
+   "desc_th": "ศึกษาหลักกฎหมายควบคู่กับจริยธรรมของผู้ใช้คอมพิวเตอร์และนักเทคโนโลยีสารสนเทศโดยเน้นแนวคิดเบื้องต้นที่เกี่ยวกับกฎหมายทั่วไปและลิขสิทธิ์ซอฟต์แวร์ กฎหมายที่เกี่ยวข้องกับการกระทำผิดเกี่ยวกับคอมพิวเตอร์ กฎหมายที่เกี่ยวข้องกับสื่ออิเล็กทรอนิกส์และอาชญากรรมทาง คอมพิวเตอร์ กฎหมายคุ้มครองข้อมูลส่วนบุคคล กฎหมายที่เกี่ยวข้องกับทำธุรกรรมอิเล็กทรอนิกส์",
+   "desc_en": "Study of the law and the ethics of the use of computers and information technology. By focusing on concepts and software licensing law. Laws related to the crime on the computer, electronic media and computer crime. Legal Protection of Personal Data Laws relating to electronic transactions."
+  },
+  {
+   "code": "ST207",
+   "name": "Probability and Statistics",
+   "credits": 3,
+   "prereq": "",
+   "group": "CORE",
+   "subgroup": "กลุ่มวิชาแกน",
+   "name_th": "ความน่าจะเป็นและสถิติ",
+   "hours": "3-0-6",
+   "desc_th": "ศึกษาแนวคิดพื้นฐานเกี่ยวกับความน่าจะเป็น การแจกแจงความน่าจะเป็น การแจกแจงที่สำคัญจากการสุ่มตัวอย่าง การประมาณค่า การทดสอบสมมติฐาน การวิเคราะห์ความแปรปรวน การถดถอยและสหสัมพันธ์ การแจกแจงไคสแควร์กับการวิเคราะห์ความถี่ สถิติที่ไม่ใช้พารามิเตอร์",
+   "desc_en": "Study fundamental of probability, probability distribution, sampling distribution, estimation, hypothesis testing, ANOVA, regression and correlation analysis, chi-square test with frequency analysis, and nonparametric statistic."
+  },
+  {
+   "code": "CS100",
+   "name": "Introduction to Computational Thinking",
+   "credits": 3,
+   "prereq": "",
+   "group": "REQ",
+   "subgroup": "กลุ่มประเด็นด้านองค์กรและระบบสารสนเทศ",
+   "name_th": "การคิดเชิงคำนวณเบื้องต้น",
+   "hours": "3-0-6",
+   "desc_th": "ศึกษาพื้นฐานเบื้องต้นของเครื่องคอมพิวเตอร์ทั้งในด้านฮาร์ดแวร์และซอฟต์แวร์ เพื่อการวิเคราะห์โจทย์และแก้ปัญหาสำหรับการโปรแกรมเบื้องต้น การออกแบบผังงาน การพัฒนาขั้นตอนวิธีการโปรแกรมด้วยผังงาน การศึกษาพื้นฐานโครงสร้างภาษาโปรแกรมคอมพิวเตอร์ ชนิดข้อมูล ตัวแปร นิ พจน์คำสั่งกำหนดค่า การใช้คำสั่งควบคุมเบื้องต้น",
+   "desc_en": "Introduction to Computing System, hardware, software, basic of problem analysis and solving, flowchart, flowchart design, solving problem using flowchart, fundamental of computer language structure, data type, variable, expressions, assignment statement, control statements basic."
+  },
+  {
+   "code": "CS436",
+   "name": "Software Engineering",
+   "credits": 3,
+   "prereq": "สอบได้ CS310",
+   "group": "REQ",
+   "subgroup": "กลุ่มประเด็นด้านองค์กรและระบบสารสนเทศ",
+   "name_th": "วิศวกรรมซอฟต์แวร์",
+   "hours": "3-0-6",
+   "desc_th": "ศึกษาความรู้เบื้องต้นเกี่ยวกับวิศวกรรมซอฟต์แวร์ ซึ่งประกอบไปด้วยกระบวนการในการพัฒนาซอฟต์แวร์รูปแบบต่าง ๆ การวิเคราะห์ความต้องการของผู้ใช้ การออกแบบสถาปัตยกรรมซอฟต์แวร์และการจัดทำแบบจำลองแสดงโครงสร้างหรือองค์ประกอบภายในซอฟต์แวร์ การออกแบบส่วนติดต่อกับผู้ใช้การบริหารจัดการโครงการพัฒนาซอฟต์แวร์ การประเมินค่าใช้จ่ายในโครงการพัฒนาซอฟต์แวร์ การทดสอบระบบ การตรวจสอบความถูกต้องและการทวนสอบ การดำเนินงานของซอฟต์แวร์ การรับประกันคุณภาพซอฟต์แวร์ (เช่น มาตรฐานการรับประกันคุณภาพซอฟต์แวร์แบบ CMMI และ ISO) เครื่องมือสนับสนุนกระบวนการทางด้านวิศวกรรมซอฟต์แวร์ วิธีการในการพัฒนาซอฟต์แวร์แบบอไจล์ รวมถึงศึกษากรอบแนวคิดในการพัฒนาซอฟต์แวร์แบบสกรัม",
+   "desc_en": "Introduction to software engineering, covering software processes, requirements analysis, system architectural design and modeling, Graphical User Interface (GUI) design, software project management, cost estimation for software project, system testing, software validation and verification, software quality assurance (e.g., Capability Maturity Model Integration (CMMI) and International Standard Organization (ISO)), Computer-Aided Software Engineering (CASE) tools, Agile methodology, and SCRUM framework."
+  },
+  {
+   "code": "IT446",
+   "name": "Human-Computer Interaction",
+   "credits": 3,
+   "prereq": "",
+   "group": "REQ",
+   "subgroup": "กลุ่มประเด็นด้านองค์กรและระบบสารสนเทศ",
+   "name_th": "ปฏิสัมพันธ์ระหว่างมนุษย์กับคอมพิวเตอร์",
+   "hours": "3-0-6",
+   "desc_th": "ความรู้เบื้องต้นเกี่ยวกับคอมพิวเตอร์กราฟิกและการประมวลผลภาพ แนวความคิดเกี่ยวกับปัจจัยของมนุษย์และการออกแบบอินเทอร์เฟสที่เกี่ยวข้องกับศักยภาพของทั้งมนุษย์และคอมพิวเตอร์ ระบบการให้ความช่วยเหลือเมื่อมีปัญหา รูปแบบการปฏิสัมพันธ์ และหลักการออกแบบที่มองเห็นได้ แ บบจำลองการอินเทอร์เฟสของผู้ใช้ และเครื่องมือที่นำมาพัฒนา ผลกระทบของเทคโนโลยีที่มีต่อมนุษย์ วางแผนในการเลือกใช้เทคโนโลยี การนำมาปฏิบัติและการใช้เทคโนโลยีเพื่อให้ผลกระทบปรากฏออกมาในเชิงบวก",
+   "desc_en": "Introduction to Human -Computer Interaction includes fundamental of computer graphics and visualization, human factor and interface design related to the interaction between computer and human, the helping system, the interaction format and the visual desig n of principles, planning of using appropriate technologies to the different users, and the effective uses of technologies for the positive feedback."
+  },
+  {
+   "code": "CS497",
+   "name": "Computer Science Project I",
+   "credits": 1,
+   "prereq": "สอบได้ CS403",
+   "group": "REQ",
+   "subgroup": "กลุ่มเทคโนโลยีเพื่องานประยุกต์",
+   "name_th": "โครงงานวิทยาการคอมพิวเตอร์ 1",
+   "hours": "0-3-1",
+   "desc_th": "นักศึกษาต้องดำเนินการ วางแผน และออกแบบโครงงานเกี่ยวกับวิทยาการคอมพิวเตอร์ มีการเสนอโครงงานและรายงานเพื่อดำเนินการใน คพ. 498 โครงงานวิทยาการคอมพิวเตอร์ 2",
+   "desc_en": "Student must complete a specific project by planning and designing a computer science project. The student needs to present and report the project topics and prepare prototype required for CS 498 Computer Science Project II."
+  },
+  {
+   "code": "CS498",
+   "name": "Computer Science Project II",
+   "credits": 3,
+   "prereq": "สอบได้ CS497",
+   "group": "REQ",
+   "subgroup": "กลุ่มเทคโนโลยีเพื่องานประยุกต์",
+   "name_th": "โครงงานวิทยาการคอมพิวเตอร์ 2",
+   "hours": "0-9-3",
+   "desc_th": "นักศึกษาต้องดำเนินการพัฒนาระบบคอมพิวเตอร์ในโครงงานให้เสร็จสมบูรณ์ใช้งานได้จริงจัดทำเอกสารประกอบโครงงาน และสอบปากเปล่าเกี่ยวกับโครงงานที่ทำ",
+   "desc_en": "A continuation of CS 497 Computer Science Project I to develop a complete computer system application and project documentation. A student must take an oral examination relating to his/her project."
+  },
+  {
+   "code": "IT358",
+   "name": "Technology Entrepreneurship",
+   "credits": 3,
+   "prereq": "",
+   "group": "REQ",
+   "subgroup": "กลุ่มเทคโนโลยีเพื่องานประยุกต์",
+   "name_th": "ความเป็นผู้ประกอบการด้านเทคโนโลยี",
+   "hours": "3-0-6",
+   "desc_th": "ศึกษาแนวคิด ความหมายที่เกี่ยวข้องกับการเริ่มธุรกิจและจัดการธุรกิจด้านเทคโนโลยีสำหรับบริษัทใหม่ ตลอดจนเทคนิคการจัดการธุรกิจเบื้องต้นที่จำเป็นสำหรับการเป็นเจ้าของธุรกิจ เช่น ด้านการบัญชีด้านการเงิน ด้านการตลาด เป็นต้น นอกจากนี้ยังศึกษาบทบาทขององค์กรทั้งภาครัฐและเอกชนที่ มีต่อการพัฒนาด้านการประกอบธุรกิจ และศึกษาแนวโน้มของเศรษฐกิจในอนาคต อันสืบเนื่องจากสภาวะทางการเมืองและเศรษฐกิจในปัจจุบัน",
+   "desc_en": "Study concepts and meaning related to starting and managing technology - based new ventures. Roles as well as preliminary business management techniques needed to become entrepreneurs, such as finance, accounting, and marketing. The course also covers the role of both the public and private sectors toward business development, and trend of the economy in the future due to political and economic conditions in the present."
+  },
+  {
+   "code": "IT359",
+   "name": "Ideas Generation for Technology Start-up Ventures",
+   "credits": 3,
+   "prereq": "",
+   "group": "REQ",
+   "subgroup": "กลุ่มเทคโนโลยีเพื่องานประยุกต์",
+   "name_th": "การสร้างกระบวนความคิดสำหรับบริษัทใหม่ด้านเทคโนโลยี",
+   "hours": "3-0-6",
+   "desc_th": "ศึกษาเชิงปฏิบัติเพื่อให้นักศึกษาเริ่มกระบวนการสร้างกิจการใหม่ด้านเทคโนโลยีหรือแพลตฟอร์มเทคโนโลยี ฝึกความคิดสร้างสรรค์ สร้างแนวคิดทางธุรกิจ เรียนรู้การทำงานเป็นทีม ใช้เทคนิคการสร้างสรรค์และพัฒนาทักษะการสร้างความคิด ฝึกการพัฒนาแนวคิดทางธุรกิจและวิเคราะห์โอกา สทางธุรกิจสำหรับบริษัทใหม่ด้านเทคโนโลยี ศึกษาการวิเคราะห์ความเป็นไปได้ทางธุรกิจ ตลอดจนการนำเสนอแนวคิดทางธุรกิจแก่นักลงทุนอื่น",
+   "desc_en": "Hands-on practices for students to begin the process of creating a new companies formed around a core technology or technology platform. Creativity training. Creating a business concept. Learning to work as a team. Using creative techniques and skills to g enerate ideas. Training to develop business ideas and analyze entrepreneurial opportunities for technology-based ventures. Study of business feasibility analysis, as well as presenting business ideas to investors."
+  },
+  {
+   "code": "CS310",
+   "name": "Computer Programming I",
+   "credits": 3,
+   "prereq": "",
+   "group": "REQ",
+   "subgroup": "กลุ่มเทคโนโลยีและวิธีการทางซอฟต์แวร์",
+   "name_th": "หลักการเขียนโปรแกรมคอมพิวเตอร์ 1",
+   "hours": "3-0-6",
+   "desc_th": "ระบบคอมพิวเตอร์เบื้องต้น การพัฒนาอัลกอริทึม เทคนิคในการแก้ปัญหา การเขียนผังงานการเขียนโปรแกรมโดยใช้ภาษาระดับสูง ชนิดข้อมูล ค่าคงที่ ตัวแปร นิพจน์ คำสั่งรับข้อมูลและแสดงผลลัพธ์คำสั่งกำหนดค่า คำสั่ง ควบคุม การประมวลผลข้อความ อาร์เรย์ การนำเข้าและส่งออกแฟ้ม โปรแกรมย่อยการเรียงลำดับข้อมูลและการค้นหาข้อมูลแบบเบื้องต้น การแก้จุดบกพร่อง และการทดสอบโปรแกรม แนวทางการโปรแกรมที่ดี",
+   "desc_en": "Introduction to computer systems. Algorithm development. Techniques of problem solving. Flowcharting. Programming with a high -level language: data type, constant, variable, expressions, input/output statements, assignment statement, control statements, string processing, array, file input and output, subprogram, sorting and basic searching. Program debugging and testing. Best programming practice."
+  },
+  {
+   "code": "CS311",
+   "name": "Computer Programming II",
+   "credits": 3,
+   "prereq": "สอบได้ CS310",
+   "group": "REQ",
+   "subgroup": "กลุ่มเทคโนโลยีและวิธีการทางซอฟต์แวร์",
+   "name_th": "หลักการเขียนโปรแกรมคอมพิวเตอร์ 2",
+   "hours": "3-0-6",
+   "desc_th": "การเขียนโปรแกรมที่ดี การทดสอบและแก้ไขข้อผิดพลาดในโปรแกรม หลักการพื้นฐานของการสร้างโปรแกรมที่มีส่วนติดต่อกับผู้ใช้แบบกราฟิกด้วยโมดูลพื้นฐาน เพื่อนำไปประยุกต์สำหรับการสร้างแอปพลิเคชัน ได้แก่ เดสก์ทอปแอปพลิเคชัน เว็บส่วนตัวเบื้องต้น การติดต่อระหว่างแอปพลิเคชั นกับฐานข้อมูลเบื้องต้น",
+   "desc_en": "Principles of good programming style. Debugging and testing. Fundamental concepts of creating a program with graphical user interface using basic modules. To be applied for creating applications, including Desktop applications, Basic Personal Page. Programming for connecting between applications and databases."
+  },
+  {
+   "code": "CS318",
+   "name": "Object-Oriented Programming",
+   "credits": 3,
+   "prereq": "สอบได้ CS310",
+   "group": "REQ",
+   "subgroup": "กลุ่มเทคโนโลยีและวิธีการทางซอฟต์แวร์",
+   "name_th": "การเขียนโปรแกรมเชิงวัตถุ",
+   "hours": "3-0-6",
+   "desc_th": "หลักการและแนวคิดของการโปรแกรมเชิงวัตถุ เช่น เอนแคปซูเลชัน อินเฮอร์ริแทนซ์ โพลิมอร์ฟิซึม โอเวอร์โหลดดิง การสร้างโปรแกรมโดยใช้คลาส ฟังก์ชันเมมเบอร์ คอนสตรักเตอร์ และ เดสตรักเตอร์ การเข้าถึงแบบพับลิก ไพรเวท และโพรเทค เมมเบอร์แบบสแตติกและ นอนสแตติก อินพุทและเอ าท์พุทมาตรฐาน",
+   "desc_en": "Basic concepts of object oriented programming such as encapsulation, inheritance, polymorphism, overloading. Modeling and application with classes, member functions, constructors and destructors, public, private and protected access, static and non - static members, Standard I/0."
+  },
+  {
+   "code": "CS350",
+   "name": "Data Structures",
+   "credits": 3,
+   "prereq": "สอบได้ CS311",
+   "group": "REQ",
+   "subgroup": "กลุ่มเทคโนโลยีและวิธีการทางซอฟต์แวร์",
+   "name_th": "โครงสร้างข้อมูล",
+   "hours": "3-0-6",
+   "desc_th": "ทบทวนโครงสร้างข้อมูลแบบต่างๆ ทั้งแบบเชิงเส้นและแบบไม่เชิงเส้น เช่น ต้นไม้และกราฟเป็นต้น การพัฒนา Abstract data type ชนิดต่างๆ ลิสต์แบบเรียงและไม่เรียงลำดับ แสตกและคิว โครงสร้างลิสต์แบบต่างๆ ลิสต์แบบ Circular ลิสต์แบบ Doubly-linked การใช้รีเคอร์ชันกับโครงสร้างข้อมูล ไบนารีเสิร์ซทรี โครงสร้างต้นไม้ขั้นสูง เทคนิคการเรียงข้อมูลและการค้นหาข้อมูลชั้นสูง",
+   "desc_en": "Reviewing of linear and non-linear data structures: tree and graph. Abstract data types and their implementations as data structures: sorted and unsorted lists, stacks and queues, linked structures, circular and doubly-linked lists, use of recursion with data structures, binary search trees, advance tree structures, advanced sorting and searching techniques."
+  },
+  {
+   "code": "CS410",
+   "name": "Organization of Programming Languages",
+   "credits": 3,
+   "prereq": "สอบได้ CS311",
+   "group": "REQ",
+   "subgroup": "กลุ่มเทคโนโลยีและวิธีการทางซอฟต์แวร์",
+   "name_th": "โครงสร้างภาษาคอมพิวเตอร์",
+   "hours": "3-0-6",
+   "desc_th": "หลักของภาษาคอมพิวเตอร์ ไวยากรณ์ภาษา ความหมายของคำสั่งหรือโครงสร้าง แนะนำการออกแบบหรือการสร้างภาษาคอมพิวเตอร์ต้นแบบ เช่น ภาษาเชิงโครงสร้าง ภาษาเชิงวัตถุ ภาษาเชิงหน้าที่ และภาษาทางตรรกะหรือภาษาที่มีกฎพื้นฐาน มีการเปรียบเทียบต้นแบบและสาระสำคัญของแต่ละภาษาคอมพิวเตอร์",
+   "desc_en": "Principles of programming languages, Syntax and semantics. Introduction to the design and the structure of major computer programming language paradigms : structural languages, Object-oriented languages, functional languages, logic and rule -based languages. Comparisons of different paradigms and language features."
+  },
+  {
+   "code": "CS460",
+   "name": "Artificial Intelligence",
+   "credits": 3,
+   "prereq": "สอบได้ CS310",
+   "group": "REQ",
+   "subgroup": "กลุ่มเทคโนโลยีและวิธีการทางซอฟต์แวร์",
+   "name_th": "ปัญญาประดิษฐ์",
+   "hours": "3-0-6",
+   "desc_th": "พฤติกรรมฉลาดซึ่งเกิดขึ้นโดยอัตโนมัติสำหรับการรับรู้ การมีเหตุผล และการแสดงออกมาเป็นการกระทำ การแก้ปัญหา การแทนความรู้ในคอมพิวเตอร์ การตัดสินใจ การเรียนรู้ การค้นหา การเล่นเกมการพิสูจน์ทฤษฎี การประมวลผลภาษาธรรมชาติ การควบคุมหุ่นยนต์ ระบบผู้เชี่ยวชาญ",
+   "desc_en": "Automation of intelligent behaviors to perceive, reason, and act. Problem solving. Knowledge representation. Decision making, learning, searching methods. Game playing. Theorem proving. Natural language processing. Robot control. Expert system."
+  },
+  {
+   "code": "CS461",
+   "name": "Neural Networks and Deep Learning",
+   "credits": 3,
+   "prereq": "สอบได้ ST207",
+   "group": "REQ",
+   "subgroup": "กลุ่มเทคโนโลยีและวิธีการทางซอฟต์แวร์",
+   "name_th": "โครงข่ายประสาทเทียมและการเรียนรู้เชิงลึก",
+   "hours": "3-0-6",
+   "desc_th": "ในวิชานี้ครอบคลุมพื้นฐานของ Deep Learning Vector, TensorFlow และวิธีการสร้างแบบจำลอง Neural Networks, Convolutional Networks และ Recurrent Neural Networks นอกจากศึกษาภาคทฤษฎีแล้ว นักศึกษาจะได้ทำงานในกรณีศึกษาเพื่อสามารถประยุกต์ใช้ Deep Learning ในงานต่าง ๆ",
+   "desc_en": "This course covers fundamental and theoretical concepts of Deep Learning Vector, TensorFlow, and models of Neural Networks, Convolutional Networks, and Recurrent Neural Networks. Additionally, the course also covers case studies of applications of Deep Learning in various areas."
+  },
+  {
+   "code": "CS462",
+   "name": "Data Analytics and Mining",
+   "credits": 3,
+   "prereq": "สอบได้ ST207",
+   "group": "REQ",
+   "subgroup": "กลุ่มเทคโนโลยีและวิธีการทางซอฟต์แวร์",
+   "name_th": "การวิเคราะห์ข้อมูลและเหมืองข้อมูล",
+   "hours": "3-0-6",
+   "desc_th": "ศึกษาแนวคิดและทฤษฎีเกี่ยวกับวิทยาการข้อมูลเบื้องต้น การวิเคราะห์ข้อมูล การทำเหมืองข้อมูล การจัดการข้อมูลแบบมีโครงสร้างและแบบไม่มีโครงสร้าง การสกัดรูปแบบของข้อมูลเพื่อช่วยในกระบวนการตัดสินใจ ศึกษาขั้นตอนวิธีการเรียนรู้ของเครื่องจักรในระดับเบื้องต้น การจำแนก ประเภทข้อมูลการจัดกลุ่มข้อมูล กฎความสัมพันธ์ การประเมินผลการดำเนินงานของโมเดลและการแสดงภาพนามธรรมของข้อมูล",
+   "desc_en": "This course introduces concepts and theories in data science, data analytics, data mining, the processing of structural and unstructured data, the extraction of useful patterns in the data to help the decision-making process, the introduction to machine learning algorithms, classification, association rules, clustering, model evaluation, and data visualization."
+  },
+  {
+   "code": "CS403",
+   "name": "Systems Analysis and Design",
+   "credits": 3,
+   "prereq": "สอบได้ CS310",
+   "group": "REQ",
+   "subgroup": "กลุ่มโครงสร้างพื้นฐานของระบบ",
+   "name_th": "การวิเคราะห์และการออกแบบระบบ",
+   "hours": "3-0-6",
+   "desc_th": "ศึกษาระบบสารสนเทศประเภทต่าง ๆ ที่สามารถตอบสนองการดำเนินงานภายในองค์กรเทคนิคและเครื่องมือที่ใช้ในการพัฒนาระบบ เฟสการดำเนินงานและกระบวนการทั้งหมดที่เกิดขึ้นภายใต้วงจรการพัฒนาระบบสารสนเทศ ทั้งในส่วนของการศึกษาความเป็นไปได้ในการพัฒนาระบบ ระบบการวิเคราะห์ความต้ องการของระบบ การพิจารณาทางเลือกในการพัฒนาซอฟต์แวร์ การวิเคราะห์และออกแบบองค์ประกอบที่จำเป็นต่อการดำเนินงานของระบบ การจัดทำ แบบจำลองเพื่อแสดงองค์ประกอบภายในระบบโดย Unified Modelling Language (UML) การทำระบบให้เกิดผล การจัดทำเอกสารประกอบการพัฒนาระบบ การส่งมอบระบบ และการดำเนินงานหลังการส่งมอบ",
+   "desc_en": "To study the types of Information System (IS) used for serving across the enterprise, the system development techniques and tools, phases and processes under System Development Life Cycle (SDLC): the feasibility study of system development, analyzing and defining system requirements, determining system alternatives, analyzing and designing system components, system modeling by Unified Modeling Language (UML), system implementation, system documentation, system operation and support."
+  },
+  {
+   "code": "CS413",
+   "name": "Automata, Computability, and Formal Languages",
+   "credits": 3,
+   "prereq": "สอบได้ CS311",
+   "group": "REQ",
+   "subgroup": "กลุ่มโครงสร้างพื้นฐานของระบบ",
+   "name_th": "ออโตมาตา การคำนวณได้ และภาษาฟอร์มอล",
+   "hours": "3-0-6",
+   "desc_th": "แนวคิดและทฤษฎีพื้นฐานทางวิทยาการคอมพิวเตอร์ ภาษาฟอร์มอลและทฤษฎีออโตมาตาทฤษฎีและตัวอย่างของภาษาทั่วไป ภาษาที่ไม่มีบริบท ภาษาที่ตัดสินใจได้ด้วยทัวริง ภาษาที่ระบบทัวริงรู้จำได้และภาษาที่ตัดสินใจไม่ได้ ออโตมาตาที่กำหนดสถานะได้ ออโตมาตาที่กำหนดสถานะไม่ได้ นิพ จน์ทั่วไปไวยากรณ์ที่ปราศจากบริบท พุชดาวน์ออโตมาตา และเครื่องทัวริง",
+   "desc_en": "Introduction to basic concepts and theorems in computer science. Formal language and automata theory. Theory and examples of regular languages, context -free languages, turing -decidable languages, Turing -recognizable languages and undecidable languages. Deterministic finite-state automata, Non-deterministic finite-state automata, Regular Expressions, context-free grammar, push-down automata and Turing machine."
+  },
+  {
+   "code": "CS423",
+   "name": "Internet of Things and Applications",
+   "credits": 3,
+   "prereq": "สอบได้ CS100",
+   "group": "REQ",
+   "subgroup": "กลุ่มโครงสร้างพื้นฐานของระบบ",
+   "name_th": "อินเทอร์เน็ตของทุกสรรพสิ่งและการประยุกต์",
+   "hours": "3-0-6",
+   "desc_th": "ศึกษาหลักการเบื้องต้นเกี่ยวกับหลักการและกระบวนทัศน์ของอินเทอร์เน็ตของทุกสรรพสิ่งแนวคิด สถาปัตยกรรม และกรณีศึกษา แพลตฟอร์มที่ใช้ในการพัฒนาระบบ องค์ประกอบด้านฮาร์ดแวร์และซอฟต์แวร์ โพรโตคอลการสื่อสาร การเขียนโปรแกรมแบบฝังตัว ความน่าเชื่อถือ ความมั่นคงปลอดภั ย และความเป็นส่วนตัวของข้อมูล การจัดการข้อมูลและความรู้ การพัฒนาโปรแกรมประยุกต์เบื้องต้น และการประยุกต์ใช้อินเทอร์เน็ตของทุกสรรพสิ่ง ในด้านต่างๆ ผู้เรียนจะได้พัฒนาโครงงานด้านอินเทอร์เน็ตของทุกสรรพสิ่ง",
+   "desc_en": "This course studies principles and paradigms of Internet of Things (IoT), concepts, architectures and case studies, development platforms, hardware and software components, communication protocols, reliability, security, and privacy, data and knowledge management. Students will have hand-on projects related to IoT."
+  },
+  {
+   "code": "CS430",
+   "name": "Database Systems",
+   "credits": 3,
+   "prereq": "สอบได้ CS310",
+   "group": "REQ",
+   "subgroup": "กลุ่มโครงสร้างพื้นฐานของระบบ",
+   "name_th": "ระบบฐานข้อมูล",
+   "hours": "3-0-6",
+   "desc_th": "แนวความคิดพื้นฐานเกี่ยวกับระบบฐานข้อมูล ระบบจัดการฐานข้อมูล หลักการออกแบบฐานข้อมูลเชิงสัมพันธ์ แบบจำลองข้อมูล พจนานุกรมข้อมูล เค้าร่างของฐานข้อมูล ความขึ้นแก่กันของข้อมูลการทำให้อยู่ในรูปแบบบรรทัดฐาน ภาษาสอบถามเชิงโครงสร้าง ระบบรักษาความมั่นคงปลอดภัยของระ บบฐานข้อมูล การเกิดภาวะพร้อมกัน การปิดกั้น การกู้ข้อมูลและความบูรณภาพของข้อมูล",
+   "desc_en": "This course covers the important concepts in database including Database Management Systems, Principles of Relational Database Design, Data Model, Data Dictionary, Database Schema, Functional Dependencies, Normalization, Structured Query Language (SQL), Database Security, Concurrency Control, Locking, and Recovery and Integrity."
+  },
+  {
+   "code": "CS441",
+   "name": "Algorithms Analysis and Design",
+   "credits": 3,
+   "prereq": "สอบได้ CS350",
+   "group": "REQ",
+   "subgroup": "กลุ่มโครงสร้างพื้นฐานของระบบ",
+   "name_th": "การวิเคราะห์และออกแบบขั้นตอนวิธี",
+   "hours": "3-0-6",
+   "desc_th": "วิเคราะห์ประสิทธิภาพของอัลกอริทึมในรูปของเวลาที่ใช้ในการประมวลผล ขอบเขตทางด้านสูงและต่ำของความซับซ้อนของโปรแกรม การโปรแกรมแบบพลวัต โพลิโนเมียล การประเมินฟังก์ชันโพลิโนเมียล เวกเตอร์ และการคูณเมทริกซ์ การแปลงรูปแบบฟาสต์ฟูเรียร์ ปัญหาแบบเอ็นพี",
+   "desc_en": "Analyzing the asymptotic performance of algorithms. Upper and lower bounds of problem complexity. Dynamic programming. Polynomial, evaluating polynomial functions, vector and matrix multiplication. Fast Fourier transform. NP-Complete problems."
+  },
+  {
+   "code": "CS448",
+   "name": "Cybersecurity",
+   "credits": 3,
+   "prereq": "สอบได้ CS454",
+   "group": "REQ",
+   "subgroup": "กลุ่มโครงสร้างพื้นฐานของระบบ",
+   "name_th": "ความมั่นคงปลอดภัยไซเบอร์",
+   "hours": "3-0-6",
+   "desc_th": "ศึกษาหัวข้อสำคัญความมั่นคงปลอดภัย เช่น ความลับ ความถูกต้องและการใช้งานได้ ศึกษาจัดการป้องกันข้อมูลจากผู้ไม่มีสิทธิ์ การเข้าถึงโดยไม่ได้รับอนุญาต การแก้ไขข้อมูลและปฏิเสธการเข้าถึง แผนจัดการและประเมินความเสี่ยง ทฤษฎีการเข้ารหัสลับ วิธีการพิสูจน์ตัวตน ป้องกัน ระบบจากซอฟต์แวร์ประสงค์ร้าย วิธีการตรวจสอบและควบคุม แผนกู้คืนและแผนการดำเนินธุรกิจให้ต่อเนื่องได้ รวมทั้งอาชญากรรมไซเบอร์และกฎหมายไซเบอร์",
+   "desc_en": "Study for main topic of security (Confidentiality, Integrity and Availability) and data management from unauthorized or accidental access, modification, and service denial. Risk assessment and management. Theory of Cryptography. Authentication methods. Protection domains from malicious software. Audit and control methods. Recovery Planning and Business Continuity Planning. Cyber crime and cybersecurity law."
+  },
+  {
+   "code": "CS454",
+   "name": "Computer Communication Networks",
+   "credits": 3,
+   "prereq": "",
+   "group": "REQ",
+   "subgroup": "กลุ่มโครงสร้างพื้นฐานของระบบ",
+   "name_th": "เครือข่ายสื่อสารคอมพิวเตอร์",
+   "hours": "3-0-6",
+   "desc_th": "ทฤษฎีพื้นฐานของเครือข่ายคอมพิวเตอร์ โทโปโลจี ( Topology) ของเครือข่าย วิธีการและหลักปฏิบัติในการใช้เครือข่ายคอมพิวเตอร์เพื่อการสื่อสาร องค์ประกอบของเครือข่ายสื่อสารทางกายภาพ และสถาปัตยกรรม ระดับชั้นของข้อมูลในเครือข่ายสื่อสาร การนำเครื่องมือในการวินิจฉัย ออกแบบ ดำเนินการและวัดผลมาใช้และปรับแต่งเครือข่ายนั้น ๆ เ ปรียบเทียบข้อแตกต่างของสถาปัตยกรรมเครือข่ายแบบต่าง ๆและเปรียบเทียบเครื่องเมนเฟรมกับคอมพิวเตอร์ในแบบไทม์แชร์",
+   "desc_en": "Foundation of computer networks. Network topologies. Current methods and practices in the use of computer networks to enable communication. Physical and architectural elements and information layers of a communication network. Diagnostic, design, operational, and performance measurement tools used to implement, operate, and tune such a network. Contrasting different network architectures, and comparing with traditional mainframe and time-shared computer models."
+  },
+  {
+   "code": "CS320",
+   "name": "Computer Organization and Architecture",
+   "credits": 3,
+   "prereq": "",
+   "group": "REQ",
+   "subgroup": "กลุ่มฮาร์ดแวร์และสถาปัตยกรรมคอมพิวเตอร์",
+   "name_th": "โครงสร้างและสถาปัตยกรรมคอมพิวเตอร์",
+   "hours": "3-0-6",
+   "desc_th": "ระบบคอมพิวเตอร์ โครงสร้างพื้นฐาน รูปแบบคำสั่ง วิธีการอ้างถึงข้อมูล การขัดจังหวะไอโอระบบบัส โครงสร้างหน่วยจัดเก็บข้อมูล โครงสร้างหน่วยความจำและสถาปัตยกรรม พื้นฐานเส้นทางข้อมูลอย่างง่าย หน่วยควบคุม คำสั่งแบบสายท่อ คำสั่งแบบขนาน สถาปัตยกรรมแบบซิสก์และริสก์ ก ารเชื่อมต่อระหว่างโปรเซสเซอร์หลายตัว",
+   "desc_en": "Computer systems, elementary structured, instruction format, addressing modes, I/O interrupts, bus systems, storage structure, memory system organization and architecture, implementation of simple datapath; control unit; instruction pipelining; introduction to instruction-level parallelism, CISC and RISC architectures, Multiprocessor interconnection."
+  },
+  {
+   "code": "CS422",
+   "name": "Operating Systems",
+   "credits": 3,
+   "prereq": "",
+   "group": "REQ",
+   "subgroup": "กลุ่มฮาร์ดแวร์และสถาปัตยกรรมคอมพิวเตอร์",
+   "name_th": "ระบบปฏิบัติการคอมพิวเตอร์",
+   "hours": "3-0-6",
+   "desc_th": "นิยามและความหมายของคำว่าระบบปฏิบัติการ วิวัฒนาการของระบบปฏิบัติการในยุคต่างๆโครงสร้างพื้นฐานของระบบคอมพิวเตอร์ โครงสร้างพื้นฐานโดยรวมของระบบปฏิบัติการ การจัดการกระบวนการ การจัดตารางการประมวลผลของซีพียู การทำงานร่วมกันของกระบวนการ ระบบติดตาย การจัดการหน่วย ความจำ หน่วยความจำเสมือน โครงสร้างระบบไฟล์แบบต่างๆ และการสร้างระบบไฟล์ ระบบI/O โครงสร้างของหน่วยความจำสำรอง การจัดตารางการใช้งานของดิสก์ การจัดการพื้นที่ในหน่วยความจำสำรอง การประยุกต์ใช้ทฤษฎีต่างๆ ของระบบปฏิบัติการที่ทันสมัย",
+   "desc_en": "Definition and the meaning of operating system. Evolution of operating system. Computer-system structure. Operating -system structure. Process management. CPU scheduling. Process synchronization. Deadlocks. Memory management. Virtual Memory. File system co ncepts and implementation. I/O system. Secondary storage structure. Disk scheduling. Swap-space management. Implementation of modern operating systems."
+  },
+  {
+   "code": "CO301",
+   "name": "Pre-Cooperative Education",
+   "credits": 3,
+   "prereq": "",
+   "group": "ELEC",
+   "subgroup": "วิชาชีพคอมพิวเตอร์ (Cooperative Education)",
+   "name_th": "เตรียมสหกิจศึกษา",
+   "hours": "3-0-6",
+   "desc_th": "ศึกษาแนวคิดและความเข้าใจของระบบสหกิจศึกษาตลอดจนเป็นการเตรียมความพร้อมและพัฒนาทักษะด้านต่างๆ อาทิ การเขียนจดหมายสมัครงาน การเลือกสถานประกอบการ เทคนิคการเข้ารับการสัมภาษณ์งาน การพัฒนาทักษะในการสื่อสาร บุคลิกภาพ การทำงานเป็นทีม วัฒนธรรมองค์กร เทคนิคการคิดอย่างสร้างสรรค์ เทคนิคการเขียนรายงาน และการนำเสนอ ทักษะการเป็นผู้ประกอบการ และข้อควรปฏิบัติในระหว่างการปฏิบัติงาน และความปลอดภัยในสถานประกอบการ",
+   "desc_en": "Study concept and understanding of cooperative education as well as be prepare and improve some skills such as writing a job application letter, sorting corporation, learning job interview techniques, improving communication skills, personality, and teamwork skill, learning corporation culture, creative thinking technique, report writing and presentation technique, entrepreneur skill, good practice when working in corporation, and security in corporation."
+  },
+  {
+   "code": "CS390",
+   "name": "Cooperative Education",
+   "credits": 6,
+   "prereq": "สอบได้ CO301 และ CS436",
+   "group": "ELEC",
+   "subgroup": "วิชาชีพคอมพิวเตอร์ (Cooperative Education)",
+   "name_th": "สหกิจศึกษา",
+   "hours": "0-18-6",
+   "desc_th": "ศึกษาระบบการทำงานจริงในสถานประกอบการ ในฐานะพนักงานของสถานประกอบการเพื่อเสริมสร้างให้นักศึกษามีความพร้อมด้านงานอาชีพ จากการปฏิบัติงานพื้นฐาน อย่างมีหลักการและเป็นระบบ นักศึกษาจะต้องมีการฝึกปฏิบัติงานเต็มเวลาในสถานประกอบการ โดยมีระยะเวลาไม่น้อยกว่า 1 ภาคการศึกษา หรือ 16 สัปดาห์ ซึ่งเป็นงานที่มีคุณภาพหรือเป็นงานที่เน้นประสบการณ์ทำงาน (Work IntegratedLearning) ที่ตรงกับสาขาวิชาชีพของนักศึกษาหรือโครงงาน ( Project Based Learning) ที่เป็นงานที่เป็นประโยชน์ต่อองค์กร รวมถึงมีการประเมินผลการทำงานจากคณาจารย์ร่วมกับสถานประกอบการ และนักศึกษาจะต้องจัดทำรายงานสรุปผลการปฏิบัติงานสหกิจศึกษาหลังเสร็จสิ้นการปฏิบัติงาน",
+   "desc_en": "Study actual working system in corporation as a role of an officer of the corporation in order to strengthen students’ readiness in their future career by practicing basic operations systematically and principally. Students must work full-time with a corporation for not less than 1 semester or 16 weeks. The work must be a qualified work or a work integrated learning that is matched with students’ study major or project-based learning as well as profits the corporation. The work will be evaluated by instru ctors as well as the corporation and students must prepare a report that summarizes their work results after they have finished their work period with the corporation."
+  },
+  {
+   "code": "CS202",
+   "name": "Introduction to Business Computing",
+   "credits": 3,
+   "prereq": "",
+   "group": "ELEC",
+   "subgroup": "การวิจัยทางด้านคอมพิวเตอร์ (Computer Research)",
+   "name_th": "ความรู้เบื้องต้นเกี่ยวกับคอมพิวเตอร์ในวงธุรกิจ",
+   "hours": "3-0-6",
+   "desc_th": "ศึกษาความรู้เบื้องต้นเกี่ยวกับคอมพิวเตอร์ การใช้งานระบบปฎิบัติการคอมพิวเตอร์ การนำคอมพิวเตอร์มาประยุกต์ใช้กับงานด้านธุรกิจ เช่น การนำมาประยุกต์ใช้กับงานด้านการจัดพิมพ์ และ เก็บเอกสาร จดหมาย รายงาน การจัดรูปแบบเอกสาร การนำมาประยุกต์กับงานด้านการสร้างแฟ้มข้อมูล การป้อนข้อมูล การแสดงรายการข้อมูล การพิมพ์ผลลัพธ์ และนอกจากนี้ยังนำมาใช้ในงานด้านสเปรดชีด เช่น การคำนวณ การพิมพ์รายงาน และการสร้างกราฟจากข้อมูล",
+   "desc_en": "This course covers fundamental concepts of computers, exploring various operating systems, and the use of computers in business such as documentation, filing, letter and report documentation, document formatting, creation of data directories, data input, reporting data outputs, printing, and using spreadsheet software for conducting reports and graphs."
+  },
+  {
+   "code": "CS414",
+   "name": "Compiler Construction",
+   "credits": 3,
+   "prereq": "สอบได้ CS413",
+   "group": "ELEC",
+   "subgroup": "การวิจัยทางด้านคอมพิวเตอร์ (Computer Research)",
+   "name_th": "การสร้างตัวแปลภาษา",
+   "hours": "3-0-6",
+   "desc_th": "ทบทวนไวยากรณ์ ภาษา รูปแบบและความหมาย แนวคิดของการแจงส่วนและความหมายที่คลุมเครือ รูปแบบแบคคัสนอเออร์ ไวยากรณ์ปกติและการรู้จำ ตัวกราดตรวจศัพท์ ตารางสัญลักษณ์ ตัวแจงส่วน ทฤษฎีและตัวอย่างของภาษาไม่พึ่งบริบท และพุชดาวน์ออโตมาตา เทคนิคแจงส่วนแบบไม่พึ่งบริบท การแปลภาษา เทคนิคการสร้างและการปรับปรุงรหัสที่อิสระจากเครื่อง",
+   "desc_en": "Review grammars, languages, syntax and semantics. Concepts of parsing and ambiguity. Backus -Naur Form. Regular grammars and recognizers. Lexical scanners. Symbol tables. Parsers. Theory and examples of context -free languages and Push -Down Automata. Context-free parsing techniques. Techniques of machine -independent code generation and improvement."
+  },
+  {
+   "code": "CS490",
+   "name": "Seminar",
+   "credits": 3,
+   "prereq": "สอบได้วิชาเฉพาะด้าน-บังคับอย่างน้อย 3 วิชา",
+   "group": "ELEC",
+   "subgroup": "การวิจัยทางด้านคอมพิวเตอร์ (Computer Research)",
+   "name_th": "สัมมนา",
+   "hours": "3-0-6",
+   "desc_th": "ให้นักศึกษาเสนอผลงานที่ได้จากการศึกษาวิจัย หรือจากการฝึกปฏิบัติงานจริงในหน่วยงานด้านคอมพิวเตอร์ ในวงราชการ รัฐวิสาหกิจ และเอกชนตามที่ได้กำหนดให้",
+   "desc_en": "The students are assigned to study the systems in various computer centers in both public and private sectors. Presentation of study is also required."
+  },
+  {
+   "code": "CS491",
+   "name": "Special Topics I",
+   "credits": 3,
+   "prereq": "สอบได้วิชาเฉพาะด้าน-บังคับอย่างน้อย 3 วิชา",
+   "group": "ELEC",
+   "subgroup": "การวิจัยทางด้านคอมพิวเตอร์ (Computer Research)",
+   "name_th": "หัวข้อพิเศษ 1",
+   "hours": "3-0-6",
+   "desc_th": "ศึกษาหัวข้อที่น่าสนใจ และเป็นประโยชน์เกี่ยวกับสาขาต่าง ๆ ในวิชาคอมพิวเตอร์",
+   "desc_en": "Study of current interest and new developments in various fields of computer science."
+  },
+  {
+   "code": "CS492",
+   "name": "Special Topics II",
+   "credits": 3,
+   "prereq": "สอบได้วิชาเฉพาะด้าน-บังคับอย่างน้อย 3 วิชา",
+   "group": "ELEC",
+   "subgroup": "การวิจัยทางด้านคอมพิวเตอร์ (Computer Research)",
+   "name_th": "หัวข้อพิเศษ 2",
+   "hours": "3-0-6",
+   "desc_th": "ศึกษาหัวข้อที่น่าสนใจ และเป็นประโยชน์เกี่ยวกับสาขาต่างๆ ในวิชาคอมพิวเตอร์ ซึ่งแตกต่างจาก คพ. 491",
+   "desc_en": "Study of current interest and new developments in various fields of computer science."
+  },
+  {
+   "code": "CS493",
+   "name": "Special Topics III",
+   "credits": 3,
+   "prereq": "สอบได้วิชาเฉพาะด้าน-บังคับอย่างน้อย 3 วิชา",
+   "group": "ELEC",
+   "subgroup": "การวิจัยทางด้านคอมพิวเตอร์ (Computer Research)",
+   "name_th": "หัวข้อพิเศษ 3",
+   "hours": "3-0-6",
+   "desc_th": "ศึกษาหัวข้อที่น่าสนใจ และเป็นประโยชน์เกี่ยวกับสาขาต่างๆ ในวิชาคอมพิวเตอร์ ซึ่งแตกต่างจาก คพ. 491 และ คพ. 492",
+   "desc_en": "Study of current interest and new developments in various fields of computer science."
+  },
+  {
+   "code": "CS446",
+   "name": "Cloud Computing",
+   "credits": 3,
+   "prereq": "สอบได้ CS320",
+   "group": "ELEC",
+   "subgroup": "ความมั่นคงปลอดภัยทางไซเบอร์ (Cybersecurity)",
+   "name_th": "การคำนวณแบบระบบกลุ่มเมฆ",
+   "hours": "3-0-6",
+   "desc_th": "ศึกษาเกี่ยวกับแนวคิด เทคโนโลยี และสถาปัตยกรรมการคำนวณแบบระบบกลุ่มเมฆ (CloudSystems) แนวคิดขั้นพื้นฐานและแบบจำลองความมั่นคงปลอดภัยขั้นพื้นฐาน กลไก สถาปัตยกรรม การพิจารณาแบบจำลองการจัดส่งแบบระบบกลุ่มเมฆ ( Cloud Systems) แบบจำลองการคิดค่าบริการและตัววัดค่าใช้จ่าย และตัววัดการคุณภาพการให้บริการ และข้อตกลงระดับการให้บริการ",
+   "desc_en": "This course studies concepts, technology and architecture of cloud computing, fundamental concepts and models, fundamental cloud security, cloud computing mechanisms, cloud computing architecture, cloud delivery model considerations, cost metrics and pricing models, service quality metrics and SLAs"
+  },
+  {
+   "code": "CS447",
+   "name": "Blockchain and Cryptography Technology",
+   "credits": 3,
+   "prereq": "สอบได้ CS454",
+   "group": "ELEC",
+   "subgroup": "ความมั่นคงปลอดภัยทางไซเบอร์ (Cybersecurity)",
+   "name_th": "เทคโนโลยีบล็อกเชนและการเข้ารหัสลับ",
+   "hours": "3-0-6",
+   "desc_th": "ศึกษาความรู้พื้นฐานของเทคโนโลยีบล็อกเชนจากหลายๆ มุมมอง แนวคิดสำคัญ การพัฒนาสกุลเงินดิจิทัลและการทำธุรกรรมแบบกระจาย ส่วนประกอบพื้นฐานของบล็อกเชน ขั้นตอนวิธีการดำเนินการสาระสำคัญของเนื้อหาที่มีความน่าเชื่อถือ รวมถึงพื้นฐานการแฮชและการเข้ารหัส",
+   "desc_en": "This course studies foundations of blockchain technology from multiple perspectives, key concepts and developments around cryptocurrencies and distributed ledger systems, basic components of a blockchain, its operations underlying algorithms, and essentials of trust Content includes the hashing and cryptography foundations."
+  },
+  {
+   "code": "CS457",
+   "name": "Computer Security",
+   "credits": 3,
+   "prereq": "สอบได้ CS454",
+   "group": "ELEC",
+   "subgroup": "ความมั่นคงปลอดภัยทางไซเบอร์ (Cybersecurity)",
+   "name_th": "ความมั่นคงในระบบคอมพิวเตอร์",
+   "hours": "3-0-6",
+   "desc_th": "วิธีสร้างความปลอดภัยในระบบคอมพิวเตอร์ ระบบเครือข่าย และข้อมูล จากผู้ไม่มีสิทธิ์เข้าถึงข้อมูลโดยไม่ได้รับอนุญาต หรือไม่ได้ตั้งใจ การลักลอบเปลี่ยนแปลงแก้ไขข้อมูล การป้องกันเมื่อระบบปฏิเสธการให้บริการ การประเมินและการจัดการความเสี่ยง ทฤษฎีสารสนเทศ การลงรหัส ค ริปโตกราฟี กรรมวิธีรับรองความปลอดภัย ขอบเขตการป้องกันจากซอฟต์แวร์ที่ประสงค์ร้ายต่อระบบ ไวรัส ลอจิกบอมบ์ วิธีการตรวจสอบ แก่นของความปลอดภัย ความมั่นคงปลอดภัยด้านไซเบอร์ที่รวมถึงการรักษาความปลอดภัยบนอุปกรณ์เคลื่อนที่",
+   "desc_en": "Methods for securing computer systems, network, and data from unauthorized or accidental access, modification, and service denial. Risk assessment and management. Theory of information. Coding. Cryptography. Authentication methods. Protection domains from malicious software; viruses, logic bombs. Audit and control methods. Security kernels. Cybersecurity including mobile security."
+  },
+  {
+   "code": "CS458",
+   "name": "Wireless and Mobile Networks",
+   "credits": 3,
+   "prereq": "สอบได้ CS454",
+   "group": "ELEC",
+   "subgroup": "ความมั่นคงปลอดภัยทางไซเบอร์ (Cybersecurity)",
+   "name_th": "เครือข่ายระบบการสื่อสารไร้สายและอุปกรณ์สื่อสารเคลื่อนที่",
+   "hours": "3-0-6",
+   "desc_th": "ศึกษาระบบเครือข่ายไร้สาย อุปกรณ์เคลื่อนที่ในเครือข่ายไร้สาย ข้อกำหนดต่างๆ ในเครือข่ายระบบการสื่อสารไร้สายและอุปกรณ์สื่อสารเคลื่อนที่ การจัดการเครือข่าย ระบบประกันประสิทธิภาพในการรับส่งข้อมูลในเครือข่ายไร้สาย โปรแกรมประยุกต์เครือข่ายระบบการสื่อสารไร้สายและอุ ปกรณ์สื่อสารเคลื่อนที่ เช่น โปรแกรมประยุกต์ชนิดกระจาย โปรแกรมตัวกลางเชื่อมต่อ การจัดการข้อมูลในอุปกรณ์เคลื่อนที่ระบบมัลติมีเดียในอุปกรณ์เคลื่อนที่ และการสั่งงานทางไกลผ่านอุปกรณ์ไร้สาย",
+   "desc_en": "A complete treatment of the issues related to wireless networks, mobility in wireless networks, protocols in wireless and mobile networks, location management, quality of service in wireless networks; application in wireless and mobile networks including distributed applications, middleware, mobile transactions, mobile multimedia, and remote execution"
+  },
+  {
+   "code": "CS459",
+   "name": "Network Design and Management",
+   "credits": 3,
+   "prereq": "สอบได้ CS454",
+   "group": "ELEC",
+   "subgroup": "ความมั่นคงปลอดภัยทางไซเบอร์ (Cybersecurity)",
+   "name_th": "การออกแบบและการจัดการระบบเครือข่าย",
+   "hours": "3-0-6",
+   "desc_th": "ศึกษาระบบเครือข่ายพื้นฐาน เช่น การจำลองระบบเครือข่าย การประเมินประสิทธิภาพระบบเครือข่าย การวิเคราะห์ระบบเครือข่ายในเรื่องความเร็วและความล่าช้าในการรับส่งข้อมูล การออกแบบเครือข่ายแบบรวมศูนย์และแบบกระจาย โปรแกรมประยุกต์ในระบบไร้สาย การบริหารและจัดการระบบเครือข่าย โพรโทคอล SMNP และสถาปัตยกรรมและการจัดการระบบเครือข่ายแบบกระจาย",
+   "desc_en": "Basic concepts in networks; modeling and evaluation techniques; network analysis: delay, loss and throughput, centralized network design; distributed network design, network reliability; applications to local area wireless, wide area, multi-service networking, etc.; network management: SNMP, OSI management, distributed network management and architectures."
+  },
+  {
+   "code": "CS471",
+   "name": "Ethical Hacking and Penetration Testing",
+   "credits": 3,
+   "prereq": "สอบได้ CS454 และ CS310",
+   "group": "ELEC",
+   "subgroup": "ความมั่นคงปลอดภัยทางไซเบอร์ (Cybersecurity)",
+   "name_th": "การเจาะระบบเชิงจริยธรรมและการทดสอบเจาะระบบ",
+   "hours": "3-0-6",
+   "desc_th": "ศึกษาการทดสอบการเจาะระบบเชิงจริยธรรมและการทดสอบเจาะระบบ การวางแผน การลาดตระเวน การสแกน การดำเนินการหลังการเจาะระบบ และรายงานผล การเปิดเผยช่องโหว่และวิธีแก้ปัญหาที่ช่วยลดความเสี่ยงที่จะถูกโจมตี ตรวจจับการบุกรุก และใช้ประโยชน์จากช่องโหว่ใด ๆ ที่ค้นพบในสภาพแวดล้อมเครือข่ายเป้าหมาย วิธีการหลีกเลี่ยงและป้องกันการถูกเจาะระบบ เข้าใจวิธีการปกป้องการโจมตีเครือข่ายคอมพิวเตอร์อย่างมีประสิทธิภาพ",
+   "desc_en": "Study ethical hacking and penetration testing, planning, reconnaissance, scanning, post-exploitation hacking, and result reporting. Vulnerability and solutions mitigate the risk of attack. Intrusion detection, and exploit any vulnerability uncovered in the target network environment. How to avoid and prevent hacking. Understand protection approaches against computer network attacking efficiently."
+  },
+  {
+   "code": "CS472",
+   "name": "Risk Assessment and Contingency Planning",
+   "credits": 3,
+   "prereq": "สอบได้ CS454 และ CS310",
+   "group": "ELEC",
+   "subgroup": "ความมั่นคงปลอดภัยทางไซเบอร์ (Cybersecurity)",
+   "name_th": "การประเมินความเสี่ยงและวางแผนรับมือเหตุฉุกเฉิน",
+   "hours": "3-0-6",
+   "desc_th": "ศึกษาภาพรวมของสิ่งที่ต้องคำนึงถึงโดยเบื้องต้นและกระบวนการที่เหมาะสมในการเตรียมพร้อมให้กับองค์กรสำหรับการเปลี่ยนแปลงโครงสร้างพื้นฐานและการดำเนินการด้านเทคโนโลยี กรอบการประเมินความเสี่ยงด้านเทคโนโลยีขององค์กรและโครงสร้างเทคโนโลยี ออกแบบ ทดลองใช้ และทดสอบแผนรับมือเหตุฉุกเฉิน ทั้งการวิเคราะห์ผลกระทบทางธุรกิจ การวางแผนความต่อเนื่องทางธุรกิจ และแผนการฟื้นฟูหลังจากการเปลี่ยนแปลง",
+   "desc_en": "Study an overview of fundamental considerations and proper processes to prepare organizations for disruptions of information technology infrastructures and operations. Framework of information technology risk management. Design, implement and test contingency plans including business impact analyses, business continuity plans, and disaster recovery plans."
+  },
+  {
+   "code": "CS473",
+   "name": "Incident Response Management",
+   "credits": 3,
+   "prereq": "สอบได้ CS454 และ CS310",
+   "group": "ELEC",
+   "subgroup": "ความมั่นคงปลอดภัยทางไซเบอร์ (Cybersecurity)",
+   "name_th": "การจัดการการตอบสนองต่อเหตุการณ์",
+   "hours": "3-0-6",
+   "desc_th": "ศึกษาการบริหารความพร้อมในการรับมือฉุกเฉินและตรวจพิสูจน์พยานหลักฐานทางดิจิทัลทักษะและความรู้ด้านการสืบสวนทางการและรับมือต่อเหตุการณ์ มุ่งเน้นการละเมิดระบบ ภัยคุกคามชั้นสูงและการดำเนินการต่อต้านภัยคุกคาม ทักษะด้านการเก็บและวิเคราะห์ข้อมูลทั้งจากระบบปฏิบัติการต่าง ๆ",
+   "desc_en": "Study response management and digital forensics. Skills and knowledge needed to conduct formal investigations and manage incident response. Focus on system breaches, advanced persistent threats, and anti-forensic practices. Skills needed to collect and analyze data for several Operating Systems."
+  },
+  {
+   "code": "CS474",
+   "name": "Secure Software Design",
+   "credits": 3,
+   "prereq": "สอบได้ CS403",
+   "group": "ELEC",
+   "subgroup": "ความมั่นคงปลอดภัยทางไซเบอร์ (Cybersecurity)",
+   "name_th": "การออกแบบซอฟต์แวร์ที่มั่นคงปลอดภัย",
+   "hours": "3-0-6",
+   "desc_th": "ศึกษากระบวนการและขั้นตอนสำหรับการพัฒนาระบบซอฟต์แวร์ที่ปลอดภัยและช่องโหว่ทั่วไปของโปรแกรมประยุกต์ องค์รวมทุกมิติด้านความปลอดภัยของโปรแกรมประยุกต์ เทคนิคการตรวจสอบช่องโหว่ของซอฟต์แวร์ กระบวนการในการลดช่องโหว่นั้น และกระบวนการทั่วไปเพื่อให้มั่นใจว่าการออกแบบซอฟต์แวร์เป็นการออกแบบซอฟต์แวร์ที่ปลอดภัย",
+   "desc_en": "Study processes and procedures for developing secure software systems and vulnerabilities found in software applications. A holistic approach to application security. Technical of vulnerabilities found in software, procedures for mitigating such vulnerabil ities, and general procedures to ensure software design is a secure software design."
+  },
+  {
+   "code": "CS475",
+   "name": "Cloud Systems Security",
+   "credits": 3,
+   "prereq": "สอบได้ CS454 และ CS310",
+   "group": "ELEC",
+   "subgroup": "ความมั่นคงปลอดภัยทางไซเบอร์ (Cybersecurity)",
+   "name_th": "ความมั่นคงปลอดภัยของระบบกลุ่มเมฆ",
+   "hours": "3-0-6",
+   "desc_th": "การศึกษาการรักษาความปลอดภัย โครงสร้างพื้นฐานเทคโนโลยีสารสนเทศบนระบบกลุ่มเมฆ(Cloud Systems) ครอบคลุมข้อกำหนดด้านสถาปัตยกรรมและการออกแบบของระบบกลุ่มเมฆ ( CloudSystems) รวมถึงหัวข้อความมั่นคงปลอดภัยของข้อมูล แพลตฟอร์ม และแอปพลิเคชัน มีการตรวจสอบการทำงานของระบบระบบกลุ่มเมฆ (Cloud Systems) และประเด็นทางกฎหมายและการปฏิบัติตามข้อกำหนด",
+   "desc_en": "Study cybersecurity, basic cloud -based information technology infrastructure covers architecture and design requirements of cloud system including security issues of data, platform, and applications. Review cloud operation and legal issues and compliance practices."
+  },
+  {
+   "code": "CS431",
+   "name": "Advanced Database Systems",
+   "credits": 3,
+   "prereq": "สอบได้ CS430",
+   "group": "ELEC",
+   "subgroup": "วิทยาศาสตร์ทางข้อมูล (Data Science)",
+   "name_th": "ระบบฐานข้อมูลขั้นสูง",
+   "hours": "3-0-6",
+   "desc_th": "ครอบคลุมเนื้อหาระบบฐานข้อมูลที่อยู่ในงานวิจัยสมัยใหม่และอยู่ในอุตสาหกรรมซอฟต์แวร์เช่น ระบบฐานข้อมูลแบบกระจายเบื้องต้น ระบบฐานข้อมูลมัลติมีเดียเบื้องต้น ระบบการวิธีการค้นหาข้อมูลระบบฐานข้อมูลที่รองรับข้อมูลจำนวนมาก ระบบฐานข้อมูลแบบกระจาย ระบบฐานข้อมูลสำหรั บระบบเว็บและฐานข้อมูล NoSQL",
+   "desc_en": "Covers the latest trends in both database research and in the database industry: object-relational databases, multimedia databases, information retrieval, multidimensional databases, data mining, decision support, OLAP, distributed databases, heterogeneous databases, WWW databases, and NoSQL database."
+  },
+  {
+   "code": "CS432",
+   "name": "Distributed Database Systems",
+   "credits": 3,
+   "prereq": "สอบได้ CS430",
+   "group": "ELEC",
+   "subgroup": "วิทยาศาสตร์ทางข้อมูล (Data Science)",
+   "name_th": "ระบบฐานข้อมูลแบบกระจาย",
+   "hours": "3-0-6",
+   "desc_th": "ศึกษาทฤษฏีและการออกแบบระบบฐานข้อมูลแบบกระจาย การควบคุมการทำงานแบบร่วมกัน การแก้ปัญหาของการรอตลอดกาลของโปรแกรม การจัดการข้อมูลซ้ำซ้อน วิธีการดึงข้อมูลจากระบบฐานข้อมูลแบบกระจาย เครื่องจักรฐานข้อมูลแบบขนาน ระบบฐานข้อมูลแบบกระจายกับเครื่องให้บริการมัลติมีเดีย และ ระบบฐานข้อมูลจำนวนมาก",
+   "desc_en": "Theory and design of distributed database systems. Concurrency control and recovery, distributed deadlock detection, replication, query processing and optimization, parallel database machines, multimedia servers, and heterogeneous multidatabase systems."
+  },
+  {
+   "code": "CS434",
+   "name": "Data Mining",
+   "credits": 3,
+   "prereq": "สอบได้ CS430",
+   "group": "ELEC",
+   "subgroup": "วิทยาศาสตร์ทางข้อมูล (Data Science)",
+   "name_th": "การทำเหมืองข้อมูล",
+   "hours": "3-0-6",
+   "desc_th": "การทำเหมืองข้อมูลและแมชชีนเลิร์นนิงเบื้องต้น แนวคิด ข้อมูลเชิงรายการ ตัวแปรข้อมูลวิธีการจำแนกข้อมูล ต้นไม้ช่วยตัดสินใจ การประเมินประสิทธิภาพและความน่าเชื่อถือของโมเดล การประเมินประสิทธิภาพด้วยลิฟท์และต้นทุน การเตรียมข้อมูลเพื่อการค้นหาความรู้ การจัดกลุ่มข้ อมูล การหากฎความสัมพันธ์ การแสดงข้อมูลภาพ การสรุปข้อมูล การหาแนวโน้มที่ผิดปกติ การประยุกต์กับการตลาดแบบเจาะจงและโมเดลลูกค้า การประยุกต์กับการวิเคราะห์ข้อมูลไมโครอาร์เรย์ การประยุกต์กับเรื่องอื่นๆผลกระทบต่อสังคมของการทำเหมืองข้อมูลกับแนวโน้มในอนาคต และหัวข้อเหมืองข้อมูลขั้นสูง",
+   "desc_en": "Introduction to data mining and machine learning, concepts, instances, and attributes, classification methods, decision trees, evaluation and credibility, evaluation with lift and cost, data preparation for knowledge discovery, clustering, association rules, visualization, summarization, and deviation detection, applications in targeted marketing and customer modeling, applications with genomic microarray data analysis, applications in other areas, data mining and society and its future direction, and advanced topics in data mining."
+  },
+  {
+   "code": "CS443",
+   "name": "Data Warehousing",
+   "credits": 3,
+   "prereq": "สอบได้ CS430",
+   "group": "ELEC",
+   "subgroup": "วิทยาศาสตร์ทางข้อมูล (Data Science)",
+   "name_th": "การทำคลังข้อมูล",
+   "hours": "3-0-6",
+   "desc_th": "แนวคิดเกี่ยวกับดาต้าแวร์เฮ้าส์ซิ่ง ลักษณะของดาต้าแวร์เฮ้าส์ซิ่ง อุปสรรคและข้อเสียของดาต้าแวร์เฮ้าส์ซิ่ง สถาปัตยกรรมของดาต้าแวร์เฮ้าส์ซิ่ง การออกแบบดาต้าแวร์เฮ้าส์ซิ่ง โครงสร้างการจัดเก็บข้อมูลภายในดาต้าแวร์เฮ้าส์ซิ่ง การรวบรวมข้อมูล ความซับซ้อนและเทคนิค ก ารสร้างข้อมูลที่มีคุณภาพ ดาต้ามาร์ท ดาต้ามายนิ่ง ดาต้าเว็บเฮ้าส์ซิ่ง เว็บมายนิ่ง",
+   "desc_en": "Introduction to Data warehousing concept. Characteristics of data warehousing. Drawbacks of data warehousing. Architecture of data warehousing. Design issues of the data warehousing. Internal data structure for the data warehousing. Data integration. Complexity and techniques. Creating high quality data. Data mart, data mining, data webhousing, and web mining."
+  },
+  {
+   "code": "CS445",
+   "name": "Big Data Systems",
+   "credits": 3,
+   "prereq": "สอบได้ CS430",
+   "group": "ELEC",
+   "subgroup": "วิทยาศาสตร์ทางข้อมูล (Data Science)",
+   "name_th": "ระบบข้อมูลมหัต",
+   "hours": "3-0-6",
+   "desc_th": "คลอบคลุมเนื้อหาเกี่ยวกับระบบข้อมูลมหัต กระบวนการในการจัดการข้อมูลมหัต และโครงสร้างของศูนย์ข้อมูล ซึ่งประกอบไปด้วย ระบบเชิงสัมพันธ์ ระบบกระจาย ระบบกราฟ NoSQL และNewSQL ในส่วนของซอฟต์แวร์จะคลอบคลุม แผนที่ลด การจัดเก็บข้อมูลแบบคีย์แวลู การประมวลผลสตรีมการประมวลผลกราฟ และระบบที่ประยุกต์ใช้วิธีการเรียนรู้ของเครื่องจักร",
+   "desc_en": "This lecture covers big data systems, big data management processes, and data center infrastructure which includes relational systems, distributed systems, graph systems, NoSQL, and NewSQL. The software discussed will cover Map Reduce, key value stores, stream processing, graph processing, and machine learning systems."
+  },
+  {
+   "code": "CS463",
+   "name": "Text Analytics",
+   "credits": 3,
+   "prereq": "สอบได้ CS486",
+   "group": "ELEC",
+   "subgroup": "วิทยาศาสตร์ทางข้อมูล (Data Science)",
+   "name_th": "การวิเคราะห์ข้อความ",
+   "hours": "3-0-6",
+   "desc_th": "ศึกษาแนวคิดและทฤษฎีในการประมวลผลข้อความภาษาธรรมชาติ เครื่องมือที่ใช้ประมวลผลข้อความในคลังข้อความแบบอัตโนมัติ ศึกษากระบวนการเตรียมข้อมูลเบื้องต้น เช่น การตัดข้อความ การกําจัดคำหยุด การแปลงคําให้อยู่ในรูปแบบรากศัพท์ การลดรูปของคํา ศึกษาทฤษฎีเบื้องต้นของระบบที่ เกี่ยวข้องกับการประมวลผลข้อความ ได้แก่ ระบบสืบค้นคืนสารสนเทศ ระบบวิเคราะห์ความรู้สึกและการทำเหมืองความคิดเห็น และระบบสรุปข้อความอัตโนมัติ",
+   "desc_en": "This course introduces the concepts on textual data collection, principle of corpora creation, textual data normalization, statistical, and machine learning concepts for modeling the information in textual corpora. The other principles include an applicati on of sentiment analysis and opinion mining, document classification, and automatic text summarization."
+  },
+  {
+   "code": "CS486",
+   "name": "Text Processing",
+   "credits": 3,
+   "prereq": "สอบได้ CS310",
+   "group": "ELEC",
+   "subgroup": "วิทยาศาสตร์ทางข้อมูล (Data Science)",
+   "name_th": "การประมวลผลข้อความ",
+   "hours": "3-0-6",
+   "desc_th": "ศึกษาแนวคิดและทฤษฎีในการประมวลผลข้อความภาษาธรรมชาติ เครื่องมือที่ใช้ประมวลผลข้อความในคลังข้อความแบบอัตโนมัติ ศึกษากระบวนการเตรียมข้อมูลเบื้องต้น เช่น การตัดข้อความ การกําจัดคำหยุด การแปลงคําให้อยู่ในรูปแบบรากศัพท์ การลดรูปของคํา ศึกษาทฤษฎีเบื้องต้นของระบบที่ เกี่ยวข้องกับการประมวลผลข้อความ ได้แก่ ระบบสืบค้นคืนสารสนเทศ ระบบวิเคราะห์ความรู้สึกและการทำเหมืองความคิดเห็น และระบบสรุปข้อความอัตโนมัติ",
+   "desc_en": "This course introduces essential concepts and theories in the processing of natural language text. It explores additional tools for providing the automated processing of text in corpora. Fundamental text preprocessing tasks including tokenization, stopword removal, stemming, and lemmatization will be introduced. Other useful fundamental concepts on text processing systems including information retrieval, sentiment analysis and opinion mining, automatic text summarization systems will be also focused."
+  },
+  {
+   "code": "CS487",
+   "name": "R Programming",
+   "credits": 3,
+   "prereq": "สอบได้ ST207",
+   "group": "ELEC",
+   "subgroup": "วิทยาศาสตร์ทางข้อมูล (Data Science)",
+   "name_th": "การเขียนโปรแกรมภาษา R",
+   "hours": "3-0-6",
+   "desc_th": "ศึกษาความรู้เบื้องต้นในการเขียนโปรแกรมด้วยภาษา R และการประยุกต์ใช้ภาษา R ในประเด็นทางสถิติ และงานด้านวิทยาการข้อมูล โดยหัวข้อการเรียนประกอบไปด้วย ชนิดข้อมูลและโครงสร้างข้อมูลในภาษา R การสร้างฟังก์ชัน การควบคุมทิศทางการดำเนินงานภายในโปรแกรม เฟรมข้อมูล ชุดคำสั่งที่ใช้สำหรับการจัดการข้อมูล และการสร้างภาพนามธรรมของข้อมูลด้วยกลุ่มคำสั่งกราฟิกในภาษา R",
+   "desc_en": "To study the basics of programming with R and application of R programming in the area of statistical issues and Data Science. The study topics include data types and data structures in R, functions, control flow, data frame, packages for data manipulation, and data visualization by using R graphics."
+  },
+  {
+   "code": "CS488",
+   "name": "Data Visualization",
+   "credits": 3,
+   "prereq": "",
+   "group": "ELEC",
+   "subgroup": "วิทยาศาสตร์ทางข้อมูล (Data Science)",
+   "name_th": "การสร้างภาพนามธรรมของข้อมูล",
+   "hours": "3-0-6",
+   "desc_th": "ศึกษาหลักการการนำเสนอแผนภาพข้อมูลในแต่ละบริบทและชนิดของข้อมูล เครื่องมือที่ใช้นำเสนอแผนภาพข้อมูลเพื่อเสริมสร้างความเข้าใจชุดข้อมูลที่ซับซ้อนและช่วยในการตัดสินใจ การสร้างแผนภาพข้อมูลแบบคงที่และเชิงโต้ตอบ และการประเมินผลแผนภาพข้อมูล",
+   "desc_en": "This course covers the principle of data visualization for different context and different types of data, data visualization tools to advocate the understanding of and decision making, the creation of static and interactive data visualization, and the eval uation of data visualizations."
+  },
+  {
+   "code": "CS489",
+   "name": "Machine Learning",
+   "credits": 3,
+   "prereq": "สอบได้ CS462 และ ST207",
+   "group": "ELEC",
+   "subgroup": "วิทยาศาสตร์ทางข้อมูล (Data Science)",
+   "name_th": "การเรียนรู้ของเครื่องจักร",
+   "hours": "3-0-6",
+   "desc_th": "ศึกษาความรู้เบื้องต้นเกี่ยวกับการเรียนรู้ของเครื่องจักรและการรู้จำของแบบรูปทางสถิติ โดยเนื้อหาประกอบไปด้วย ทฤษฎีด้านการเรียนรู้ รูปแบบการเรียนรู้แบบมีผู้สอน (เช่น การเรียนรู้เชิงกำเนิดและการเรียนรู้เชิงเลือกปฏิบัติ การเรียนรู้แบบพาราเมตริกและแบบนอนพาราเมตริ ก โครงข่ายประสาทเทียม และซัพพอร์ตเวกเตอร์แมชชีน) และการเรียนรู้แบบไม่มีผู้สอน (เช่น การจับกลุ่ม การลดมิติ วิธีการแบบเคอร์เนล)รวมถึงการประยุกต์การเรียนรู้ของเครื่องจักรเพื่อตอบสนองงานลักษณะต่าง ๆ ได้แก่ การควบคุมหุ่นยนต์ การทำเหมืองข้อมูล การ หาเส้นทางอัตโนมัติ ชีวสารสนเทศศาสตร์ การรู้จำคำพูด การประมวลผลข้อความและข้อมูลที่ปรากฏบนเว็บ เป็นต้น",
+   "desc_en": "Introduction to machine learning and statistical pattern recognition. Topics include learning theories, supervised learning (e.g., generative and discriminative learning, parametric and non-parametric learning, artificial neural networks, support vector ma chines), unsupervised learning (e.g., clustering, dimensionality reduction, kernel methods), and discussion of the applications of machine learning (e.g., robotic control, data mining, autonomous navigation, bioinformatics, speech recognition, and text a nd web data processing)."
+  },
+  {
+   "code": "IT427",
+   "name": "Introduction to Business Intelligence System",
+   "credits": 3,
+   "prereq": "",
+   "group": "ELEC",
+   "subgroup": "วิทยาศาสตร์ทางข้อมูล (Data Science)",
+   "name_th": "ระบบธุรกิจอัฉริยะเบื้องต้น",
+   "hours": "3-0-6",
+   "desc_th": "แนวคิดพื้นฐานระบบธุรกิจอัจฉริยะ โครงสร้างพื้นฐานและองค์ประกอบของระบบธุรกิจอัฉริยะ เครื่องมือที่ใช้ในการสร้างระบบธุรกิจอัฉริยะในองค์กร กระบวนการตัดสินใจ คลังข้อมูล วิธีการนำคลังข้อมูลเพื่อนำมาใช้ในองค์กร วิธีการใช้ซอฟต์แวร์ทางด้านระบบธุรกิจอัจฉริยะเป็นเครื่ องมือสำหรับการสร้างรายงานและคิดวิเคราะห์ได้ การประยุกต์ใช้ระบบธุรกิจอัจฉริยะในธุรกิจปัจจุบัน",
+   "desc_en": "The course will provide students with basic principles of business intelligence (BI), including its architecture and components, data warehousing and data mining. The students will be familiarized with related tools for implementing BI in organization to help the decision making process. Practical BI applications and platforms used in real world will also be covered."
+  },
+  {
+   "code": "CS469",
+   "name": "Computer Simulation",
+   "credits": 3,
+   "prereq": "สอบได้ CS310",
+   "group": "ELEC",
+   "subgroup": "เทคโนโลยีทางด้านสื่อ (Media Technology)",
+   "name_th": "คอมพิวเตอร์ซิมูเลชัน",
+   "hours": "3-0-6",
+   "desc_th": "การจำลองสถานการณ์โดยใช้คอมพิวเตอร์ เทคนิคการสร้างสถานการณ์จำลอง ความถูกต้องของสถานการณ์จำลอง ข้อจำกัดของเทคนิคการจำลองสถานการณ์แบบต่างๆ การเขียนโปรแกรมด้วยภาษาซิมูเลชัน",
+   "desc_en": "Simulation by using computer. Construction of simulation, validation of simulation. Limitations of simulation techniques. Programming with a simulation language."
+  },
+  {
+   "code": "CS480",
+   "name": "Computer Graphics",
+   "credits": 3,
+   "prereq": "",
+   "group": "ELEC",
+   "subgroup": "เทคโนโลยีทางด้านสื่อ (Media Technology)",
+   "name_th": "คอมพิวเตอร์กราฟิก",
+   "hours": "3-0-6",
+   "desc_th": "ศึกษาความรู้เบื้องต้นเกี่ยวกับซอฟต์แวร์ที่ใช้ในการออกแบบงานด้านคอมพิวเตอร์กราฟิกรวมถึงการศึกษาเกี่ยวกับขั้นตอนวิธีของคำสั่งที่ใช้ในการคำนวณเพื่อสร้างภาพกราฟิก กระบวนการในการสร้างและการแปลงแบบจำลองกราฟิกทั้ง 2 มิติและ 3 มิติ การแสดงผลภาพตามขอบเขตเฉพาะส่วนที่ กำหนดแบบจำลองเชิงลำดับขั้น แนวคิดเกี่ยวกับวัตถุ 3 มิติ เรขาคณิตสามมิติ กระบวนการในการแปลงและการแสดงผลภาพกราฟิก 3 มิติแบบสายท่อ การตรวจจับพื้นผิวภาพกราฟิก และการศึกษาปฏิสัมพันธ์ระหว่างวัตถุกับแสง",
+   "desc_en": "The study of fundamentals in graphic design through computer graphic software. The topics include the algorithmic approach to the study of graphic operations, the modeling and transformation process, 2D and 3D graphic elements and transformation, viewing and clipping, hierarchical modeling, 3 D concepts and objects, solid geometry, 3 D transformations and the viewing pipeline, visible surface detection, and lighting equations."
+  },
+  {
+   "code": "CS481",
+   "name": "Digital Signal and Image Processing",
+   "credits": 3,
+   "prereq": "",
+   "group": "ELEC",
+   "subgroup": "เทคโนโลยีทางด้านสื่อ (Media Technology)",
+   "name_th": "การประมวลผลสัญญาณและภาพดิจิตอล",
+   "hours": "3-0-6",
+   "desc_th": "เทคนิคการประมวลผลสัญญาณและภาพดิจิตอล รูปแบบแฟ้มข้อมูลภาพดิจิตอล การปรับแต่งภาพ การแก้ไขข้อบกพร่องของภาพ การบีบอัดภาพ การรู้จำแบบรูป การแบ่งภาพ ความรู้เบื้องต้นเกี่ยวกับคอมพิวเตอร์วิชัน",
+   "desc_en": "Digital signal and image processing techniques, file format, image enhancement, image restoration, image compression, pattern recognition, image segmentation. Introduction to computer vision."
+  },
+  {
+   "code": "CS483",
+   "name": "Image and Video Processing",
+   "credits": 3,
+   "prereq": "สอบได้ CS310",
+   "group": "ELEC",
+   "subgroup": "เทคโนโลยีทางด้านสื่อ (Media Technology)",
+   "name_th": "การประมวลภาพนิ่งและวีดิทัศน์",
+   "hours": "3-0-6",
+   "desc_th": "แนะนำความรู้เชิงทฤษฎีและเชิงปฏิบัติในการประมวลผลภาพและวีดิทัศน์ การสร้างภาพและการแทนภาพ การประมวลผลภาพลักษณ์ฐานสอง การแปลงภาพ การปรับปรุงภาพ การกำจัดสัญญาณรบกวนการบีบอัดภาพ การแบ่งส่วนภาพ การสกัดและตรวจจับคุณลักษณะเด่นในภาพ สีและโทนสี การรู้จำวัตถุ การประมวลผลวีดิทัศน์แบบสามมิติ การประมวลผลวีดิทัศน์แบบพลวัตร การประยุกต์ใช้งานต่าง ๆ",
+   "desc_en": "Introduction to the theory and practice of image and video computing; image formation and representation; binary image processing; image transformation; image enhancement; noise removal; image compression; image segmentation; feature extraction and detection; color and shading; object recognition; 3D vision; dynamic vision; applications."
+  },
+  {
+   "code": "CS484",
+   "name": "Virtual and Augmented Reality",
+   "credits": 3,
+   "prereq": "",
+   "group": "ELEC",
+   "subgroup": "เทคโนโลยีทางด้านสื่อ (Media Technology)",
+   "name_th": "ความเป็นจริงเสมือนและความเป็นจริงเสริม",
+   "hours": "3-0-6",
+   "desc_th": "ศึกษาหลักการเบื้องต้นและประวัติของความเป็นจริงเสมือน ( VR) และความเป็นจริงเสริม(AR) เทคโนโลยี ปัจจุบันทั้งซอฟท์แวร์และฮาร์ดแวร์ที่ใช้ในการพัฒนาการออกแบบการปฏิสัมพันธ์ และประสบการณ์ผู้ใช้ในโลกของความเป็นจริงเสมือนและความเป็นจริงเสริม เทคนิคการพัฒนาโดยใช้เครื่องมือช่วย แนวทางการประยุกต์ใช้ ความเป็นจริงเสมือนและความเป็นจริงเสริมในด้านต่าง ๆ เช่น การแพ ทย์การศึกษา การฝึกทักษะ งานบันเทิง",
+   "desc_en": "Study fundamental concept and history of Virtual Reality (VR) and Augmented Reality (AR), recent technology of both software and hardware that are used to develop interaction and user experience in Virtual Reality and augmented Reality, development techniques using tools to facilitate, and how to apply Virtual Reality and Augmented Reality to benefit several things such as medication, education, skill improvement, and entertainment industry."
+  },
+  {
+   "code": "CS485",
+   "name": "Multimedia Technology",
+   "credits": 3,
+   "prereq": "",
+   "group": "ELEC",
+   "subgroup": "เทคโนโลยีทางด้านสื่อ (Media Technology)",
+   "name_th": "เทคโนโลยีมัลติมีเดีย",
+   "hours": "3-0-6",
+   "desc_th": "ความรู้เบื้องต้นเกี่ยวกับการใช้คอมพิวเตอร์สำหรับมัลติมีเดีย การจัดเอกสารสื่อสิ่งพิมพ์ไฮเปอร์เท็กซ์ ไฮเปอร์มีเดีย สื่อผสมสำหรับการนำเสนอ กราฟิก ภาพเคลื่อนไหว เสียง วิดีทัศน์ เทคนิคการนำเสนอ หลักการการออกแบบส่วนต่อประสานระหว่างผู้ใช้และคอมพิวเตอร์สำหรับซอฟต์ แวร์และแอปพลิเคชันบนอุปกรณ์เคลื่อนที่",
+   "desc_en": "Introduction to computer -based multimedia. Desktop publishing. Hypertext. Hypermedia. Presentation media. Graphics. Animation. Sound. Video. Presentation techniques. Principles of Human and Computer Interface in softwares and mobile applications."
+  },
+  {
+   "code": "CS319",
+   "name": "Internet Programming I",
+   "credits": 3,
+   "prereq": "สอบได้ CS310",
+   "group": "ELEC",
+   "subgroup": "การพัฒนาซอฟต์แวร์ (Software Development)",
+   "name_th": "การเขียนโปรแกรมอินเทอร์เน็ต 1",
+   "hours": "3-0-6",
+   "desc_th": "หลักพื้นฐานของการเขียนโปรแกรมบนอินเทอร์เน็ต การเขียนเว็บเพจพื้นฐาน และการเขียนเว็บเพจแบบพลวัต พัฒนาระบบงานโดยใช้สคริปท์ของฝั่งผู้ขอใช้บริการ ฝั่งผู้ให้บริการผ่านการเชื่อมต่อฐานข้อมูล",
+   "desc_en": "Basic concepts of Web page development. Introduction to dynamic Web page development using client-side scripting, server-side scripting, and database connectivity."
+  },
+  {
+   "code": "CS356",
+   "name": "Mobile Application Development I",
+   "credits": 3,
+   "prereq": "สอบได้ CS310",
+   "group": "ELEC",
+   "subgroup": "การพัฒนาซอฟต์แวร์ (Software Development)",
+   "name_th": "การพัฒนาแอปพลิเคชันบนเครื่องมือสื่อสารไร้สาย 1",
+   "hours": "3-0-6",
+   "desc_th": "ภาพรวมของระบบปฎิบัติการของอุปกรณ์โมบาย กระบวนการการพัฒนาโมบายแอปพลิเคชันและภาษาที่ใช้ในการพัฒนาโมบายแอปพลิเคชัน แนวทางการออกแบบส่วนติดต่อผู้ใช้งาน การขออนุญาตเพื่อเชื่อมต่อหรือใช้ทรัพยากรของอุปกรณ์โมบาย การจัดการหน่วยความจำ การติดต่อฐานข้อมูล การทำงานกับสื่อมัลติมีเดีย และการรักษาความมั่นคงปลอดภัยของโมบายแอปพลิเคชันและอุปกรณ์โมบาย",
+   "desc_en": "Overview of mobile devices’ Operating System, process of mobile application development and programming language used for mobile application development, concept of user interface design, granting permission for connecting or using mobile devices’ resource, memory management, connecting to database, working with multimedia, and maintaining security of mobile application and mobile devices."
+  },
+  {
+   "code": "CS357",
+   "name": "Mobile Application Development II",
+   "credits": 3,
+   "prereq": "สอบได้ CS356",
+   "group": "ELEC",
+   "subgroup": "การพัฒนาซอฟต์แวร์ (Software Development)",
+   "name_th": "การพัฒนาแอปพลิเคชันบนเครื่องมือสื่อสารไร้สาย 2",
+   "hours": "3-0-6",
+   "desc_th": "การสร้างและพัฒนาโมบายแอปพลิเคชันเชื่อมต่อฐานข้อมูลขั้นสูง การทำงานเกี่ยวกับแผนที่และการจับการเคลื่อนไหวของอุปกรณ์โมบาย การสร้างงานกราฟิก การจัดการด้านความมั่นคงปลอดภัยของข้อมูลในโมบายแอปพลิเคชัน การเผยแพร่โมบายแอปพลิเคชันและการหารายได้จากโมบายแอปพลิเคชัน",
+   "desc_en": "Designing and developing mobile application connects to advance database, working with map and tracking mobile devices, designing graphic, security management of information stored in mobile application, publishing mobile application and monetizing from mobile application."
+  },
+  {
+   "code": "CS402",
+   "name": "Computer Applications in Business",
+   "credits": 3,
+   "prereq": "สอบได้ CS403",
+   "group": "ELEC",
+   "subgroup": "การพัฒนาซอฟต์แวร์ (Software Development)",
+   "name_th": "การใช้คอมพิวเตอร์ทางด้านธุรกิจ",
+   "hours": "2-2-6",
+   "desc_th": "ธุรกิจการค้าในรูปแบบต่างๆ การเตรียมข้อมูล การประยุกต์โปรแกรมสำเร็จรูปกับระบบงานโปรแกรมสำเร็จรูปเงินเดือน โปรแกรมสำเร็จรูปสินค้าคงคลัง โปรแกรมสำเร็จรูปทางการวิเคราะห์การเงินรวมถึงระบบสารสนเทศที่ใช้ในองค์กร เช่น ระบบอีอาร์พี ระบบบริหารความสัมพันธ์ลูกค้า และธุรกิจเชี่ยวชาญการใช้แอปพลิเคชันบนอุปกรณ์เคลื่อนที่เพื่อการตลาด ประชาสัมพันธ์ และการซื้อขาย",
+   "desc_en": "Certain system aspects in business and industry: financial institute, hotel, hospital, trading. Data preparation. Applications of various software packages to selected topics in business and industry for example payroll package, inventory control package, financial analysis package. Information System used in an enterprise such as Enterprise Resource Planning, Customer Relation Management system and Business intelligence system. Commerialization of mobile applications for marketing, advertizing, and trading."
+  },
+  {
+   "code": "CS411",
+   "name": "Object-Oriented Analysis and Design",
+   "credits": 3,
+   "prereq": "สอบได้ CS311",
+   "group": "ELEC",
+   "subgroup": "การพัฒนาซอฟต์แวร์ (Software Development)",
+   "name_th": "การวิเคราะห์และออกแบบโปรแกรมเชิงวัตถุ",
+   "hours": "3-0-6",
+   "desc_th": "นิยามและคุณสมบัติของภาษาเชิงวัตถุ วัตถุ คลาส เอ็นแคบซูเลชัน อินเฮอริแทนซ์ และโพลีมอร์ฟิซึม แนวความคิดและเทคนิคของการเขียนโปรแกรมเชิงวัตถุ การวิเคราะห์และออกแบบเชิงวัตถุ การสร้างและการพัฒนาฐานข้อมูลเชิงวัตถุและโปรแกรมประยุกต์ หลักการที่ใช้ในเทคโนโลยีเชิงวัต ถุ แบบจำลองความสัมพันธ์ระหว่างวัตถุ แบบจำลองพฤติกรรมของวัตถุ วิธีการและเทคนิคในการพัฒนาซอฟต์แวร์เชิงวัตถุเช่น design pattern, Unified Model Language และ Rational Unified Process",
+   "desc_en": "Definition and characteristics of object - oriented languages : object, classes, encapsulation, inheritance, and polymorphism . Concepts and techniques of object -oriented programming. Object-oriented analysis and design. Building and developing object -oriented databases and applications. Principle concepts used in object -oriented technology. Object - relationship model, object -behavior model. Methods and techniques for object -oriented software development: design pattern, Unified Model Language and Rational Unified Process."
+  },
+  {
+   "code": "CS415",
+   "name": "Internet Programming II",
+   "credits": 3,
+   "prereq": "สอบได้ CS319",
+   "group": "ELEC",
+   "subgroup": "การพัฒนาซอฟต์แวร์ (Software Development)",
+   "name_th": "การเขียนโปรแกรมอินเทอร์เน็ต 2",
+   "hours": "3-0-6",
+   "desc_th": "การเขียนโปรแกรมอินเทอร์เน็ตขั้นสูง เช่น การเขียนโปรแกรมที่ทำงานแบบพร้อมกัน การเขียนโปรแกรมเชิงวัตถุ การเขียนโปรแกรมสำหรับฐานข้อมูลสำหรับอินเทอร์เน็ต ระบบความปลอดภัยและการนำข้อมูลแสดงในเครือข่าย การเขียนโปรแกรมฝั่งเครื่องให้บริการ ซีเอ็ซเอ็ซ และ กรอบแนวคิดที่ เป็นที่นิยมในการเขียนโปรแกรมบนอินเทอร์เน็ต",
+   "desc_en": "Advanced issues in Internet programming, including concurrent programming, object-oriented programming for Internet, database programming for Internet, security and network publishing, Server -side programming and other major internet programming frameworks."
+  },
+  {
+   "code": "CS416",
+   "name": "Enterprise Application Development",
+   "credits": 3,
+   "prereq": "สอบได้ CS403",
+   "group": "ELEC",
+   "subgroup": "การพัฒนาซอฟต์แวร์ (Software Development)",
+   "name_th": "การพัฒนาโปรแกรมระดับองค์กร",
+   "hours": "3-0-6",
+   "desc_th": "การออกแบบและสร้างโปรแกรมขนาดใหญ่สำหรับใช้งานในองค์กร และการพัฒนาโปรแกรมเว็บสำหรับองค์กร รวมทั้งสร้างเป็นชุดโปรแกรมพร้อมใช้ สถาปัตยกรรมโปรแกรมที่ใช้ในองค์กรยุคใหม่ เช่นสถาปัตยกรรมเชิงบริการ และสถาปัตยกรรมเว็บเซอร์วิส เป็นต้น",
+   "desc_en": "Design and implement enterprise applications and web -based enterprise applications including packaging and deploying the application. Application architecture for the modern enterprises, Service-Oriented architecture, Web-service."
+  },
+  {
+   "code": "CS204",
+   "name": "Introduction to Data Science",
+   "credits": 3,
+   "prereq": "",
+   "group": "FREE",
+   "subgroup": "วิชาเลือกเสรีที่หลักสูตรแนะนำ",
+   "name_th": "วิทยาการข้อมูลเบื้องต้น",
+   "hours": "3-0-6",
+   "desc_th": "ศึกษาหลักการพื้นฐานของวิทยาการข้อมูล วิธีการและกระบวนการในวิทยาการข้อมูล การได้มาซึ่งข้อมูล การทำความสะอาดและการจัดระเบียบข้อมูล การเข้าใจข้อมูล การจัดการข้อมูล การสร้างแบบจำลอง การประมวลผลและการวิเคราะห์ การประยุกต์ ข้อมูลขนาดใหญ่ การวิเคราะห์ข้อมูลเชิงสำรวจการสร้างมโนภาพ การสื่อสารของข้อมูล การรักษาความปลอดภัยข้อมูล ความเป็นส่วนตัวของข้อมูลและระบบธุรกิจอัจฉริยะ",
+   "desc_en": "Study fundamental of data science, methodology and process in data science. Data acquisition. Data cleaning and organizing. Data understanding. Data manipulation. Data Modelling. Data processing and analysis. Applications. Big data. Exploratory data analysis. Data communication and visualization. Data security. Data privacy and Business Intelligence."
+  }
+ ],
+ "plans": {
+  "11N": [
+   {
+    "year": 1,
+    "term": "1/1",
+    "code": "GE101"
+   },
+   {
+    "year": 1,
+    "term": "1/1",
+    "code": "CS100"
+   },
+   {
+    "year": 1,
+    "term": "1/2",
+    "code": "GE102"
+   },
+   {
+    "year": 1,
+    "term": "1/2",
+    "code": "GE103"
+   },
+   {
+    "year": 1,
+    "term": "1/2",
+    "code": "CS310"
+   },
+   {
+    "year": 1,
+    "term": "1/2",
+    "code": "EN101"
+   },
+   {
+    "year": 1,
+    "term": "1/2",
+    "code": "IT446"
+   },
+   {
+    "year": 1,
+    "term": "2",
+    "code": "GE104"
+   },
+   {
+    "year": 1,
+    "term": "2",
+    "code": "GE106"
+   },
+   {
+    "year": 1,
+    "term": "2",
+    "code": "GE107"
+   },
+   {
+    "year": 1,
+    "term": "2",
+    "code": "ST207"
+   },
+   {
+    "year": 1,
+    "term": "2",
+    "code": "CS101"
+   },
+   {
+    "year": 1,
+    "term": "2",
+    "code": "CS311"
+   },
+   {
+    "year": 2,
+    "term": "1",
+    "code": "CS318"
+   },
+   {
+    "year": 2,
+    "term": "1",
+    "code": "IT494"
+   },
+   {
+    "year": 2,
+    "term": "1",
+    "code": "CS436"
+   },
+   {
+    "year": 2,
+    "term": "1",
+    "code": "EN102"
+   },
+   {
+    "year": 2,
+    "term": "1",
+    "code": "CS350"
+   },
+   {
+    "year": 2,
+    "term": "1",
+    "code": "GE105"
+   },
+   {
+    "year": 2,
+    "term": "2",
+    "code": "CS250"
+   },
+   {
+    "year": 2,
+    "term": "2",
+    "code": "CS320"
+   },
+   {
+    "year": 2,
+    "term": "2",
+    "code": "CS413"
+   },
+   {
+    "year": 2,
+    "term": "2",
+    "code": "CS403"
+   },
+   {
+    "year": 2,
+    "term": "2",
+    "code": "CS454"
+   },
+   {
+    "year": 3,
+    "term": "1",
+    "code": "CS430"
+   },
+   {
+    "year": 3,
+    "term": "1",
+    "code": "CS448"
+   },
+   {
+    "year": 3,
+    "term": "1",
+    "code": "EN103"
+   },
+   {
+    "year": 3,
+    "term": "1",
+    "code": "ELEC1"
+   },
+   {
+    "year": 3,
+    "term": "1",
+    "code": "CS422"
+   },
+   {
+    "year": 3,
+    "term": "1",
+    "code": "CS441"
+   },
+   {
+    "year": 3,
+    "term": "2",
+    "code": "CS423"
+   },
+   {
+    "year": 3,
+    "term": "2",
+    "code": "IT359"
+   },
+   {
+    "year": 3,
+    "term": "2",
+    "code": "CS460"
+   },
+   {
+    "year": 3,
+    "term": "2",
+    "code": "CS410"
+   },
+   {
+    "year": 3,
+    "term": "2",
+    "code": "CS462"
+   },
+   {
+    "year": 3,
+    "term": "2",
+    "code": "ELEC2"
+   },
+   {
+    "year": 3,
+    "term": "2",
+    "code": "CS497"
+   },
+   {
+    "year": 4,
+    "term": "1",
+    "code": "CS461"
+   },
+   {
+    "year": 4,
+    "term": "1",
+    "code": "ELEC3"
+   },
+   {
+    "year": 4,
+    "term": "1",
+    "code": "IT358"
+   },
+   {
+    "year": 4,
+    "term": "1",
+    "code": "CS498"
+   },
+   {
+    "year": 4,
+    "term": "1",
+    "code": "ELEC4"
+   },
+   {
+    "year": 4,
+    "term": "2",
+    "code": "ELEC5"
+   },
+   {
+    "year": 4,
+    "term": "2",
+    "code": "ELEC6"
+   },
+   {
+    "year": 4,
+    "term": "2",
+    "code": "FREE1"
+   },
+   {
+    "year": 4,
+    "term": "2",
+    "code": "FREE2"
+   }
+  ],
+  "11C": [
+   {
+    "year": 1,
+    "term": "1/1",
+    "code": "GE101"
+   },
+   {
+    "year": 1,
+    "term": "1/1",
+    "code": "CS100"
+   },
+   {
+    "year": 1,
+    "term": "1/2",
+    "code": "GE102"
+   },
+   {
+    "year": 1,
+    "term": "1/2",
+    "code": "GE103"
+   },
+   {
+    "year": 1,
+    "term": "1/2",
+    "code": "CS310"
+   },
+   {
+    "year": 1,
+    "term": "1/2",
+    "code": "EN101"
+   },
+   {
+    "year": 1,
+    "term": "1/2",
+    "code": "IT446"
+   },
+   {
+    "year": 1,
+    "term": "2",
+    "code": "GE104"
+   },
+   {
+    "year": 1,
+    "term": "2",
+    "code": "GE106"
+   },
+   {
+    "year": 1,
+    "term": "2",
+    "code": "GE107"
+   },
+   {
+    "year": 1,
+    "term": "2",
+    "code": "ST207"
+   },
+   {
+    "year": 1,
+    "term": "2",
+    "code": "CS101"
+   },
+   {
+    "year": 1,
+    "term": "2",
+    "code": "CS311"
+   },
+   {
+    "year": 2,
+    "term": "1",
+    "code": "CS318"
+   },
+   {
+    "year": 2,
+    "term": "1",
+    "code": "IT494"
+   },
+   {
+    "year": 2,
+    "term": "1",
+    "code": "CS436"
+   },
+   {
+    "year": 2,
+    "term": "1",
+    "code": "EN102"
+   },
+   {
+    "year": 2,
+    "term": "1",
+    "code": "CS350"
+   },
+   {
+    "year": 2,
+    "term": "1",
+    "code": "GE105"
+   },
+   {
+    "year": 2,
+    "term": "2",
+    "code": "CS250"
+   },
+   {
+    "year": 2,
+    "term": "2",
+    "code": "CS320"
+   },
+   {
+    "year": 2,
+    "term": "2",
+    "code": "CS413"
+   },
+   {
+    "year": 2,
+    "term": "2",
+    "code": "CS403"
+   },
+   {
+    "year": 2,
+    "term": "2",
+    "code": "CS454"
+   },
+   {
+    "year": 2,
+    "term": "S",
+    "code": "FREE1"
+   },
+   {
+    "year": 2,
+    "term": "S",
+    "code": "FREE2"
+   },
+   {
+    "year": 3,
+    "term": "1",
+    "code": "CS430"
+   },
+   {
+    "year": 3,
+    "term": "1",
+    "code": "CS448"
+   },
+   {
+    "year": 3,
+    "term": "1",
+    "code": "EN103"
+   },
+   {
+    "year": 3,
+    "term": "1",
+    "code": "ELEC1"
+   },
+   {
+    "year": 3,
+    "term": "1",
+    "code": "CS422"
+   },
+   {
+    "year": 3,
+    "term": "1",
+    "code": "CS441"
+   },
+   {
+    "year": 3,
+    "term": "2",
+    "code": "CS423"
+   },
+   {
+    "year": 3,
+    "term": "2",
+    "code": "IT359"
+   },
+   {
+    "year": 3,
+    "term": "2",
+    "code": "CS460"
+   },
+   {
+    "year": 3,
+    "term": "2",
+    "code": "CS410"
+   },
+   {
+    "year": 3,
+    "term": "2",
+    "code": "CS462"
+   },
+   {
+    "year": 3,
+    "term": "2",
+    "code": "ELEC2"
+   },
+   {
+    "year": 3,
+    "term": "2",
+    "code": "CS497"
+   },
+   {
+    "year": 4,
+    "term": "1",
+    "code": "CS461"
+   },
+   {
+    "year": 4,
+    "term": "1",
+    "code": "ELEC3"
+   },
+   {
+    "year": 4,
+    "term": "1",
+    "code": "IT358"
+   },
+   {
+    "year": 4,
+    "term": "1",
+    "code": "CS498"
+   },
+   {
+    "year": 4,
+    "term": "1",
+    "code": "CO301"
+   },
+   {
+    "year": 4,
+    "term": "2",
+    "code": "CS390"
+   }
+  ],
+  "12N": [
+   {
+    "year": 1,
+    "term": "1/2",
+    "code": "GE101"
+   },
+   {
+    "year": 1,
+    "term": "1/2",
+    "code": "GE102"
+   },
+   {
+    "year": 1,
+    "term": "1/2",
+    "code": "GE103"
+   },
+   {
+    "year": 1,
+    "term": "1/2",
+    "code": "CS310"
+   },
+   {
+    "year": 1,
+    "term": "1/2",
+    "code": "EN101"
+   },
+   {
+    "year": 1,
+    "term": "1/2",
+    "code": "IT446"
+   },
+   {
+    "year": 1,
+    "term": "2",
+    "code": "GE104"
+   },
+   {
+    "year": 1,
+    "term": "2",
+    "code": "GE106"
+   },
+   {
+    "year": 1,
+    "term": "2",
+    "code": "GE107"
+   },
+   {
+    "year": 1,
+    "term": "2",
+    "code": "ST207"
+   },
+   {
+    "year": 1,
+    "term": "2",
+    "code": "CS101"
+   },
+   {
+    "year": 1,
+    "term": "2",
+    "code": "CS311"
+   },
+   {
+    "year": 1,
+    "term": "S",
+    "code": "CS100"
+   },
+   {
+    "year": 2,
+    "term": "1",
+    "code": "CS318"
+   },
+   {
+    "year": 2,
+    "term": "1",
+    "code": "IT494"
+   },
+   {
+    "year": 2,
+    "term": "1",
+    "code": "CS436"
+   },
+   {
+    "year": 2,
+    "term": "1",
+    "code": "EN102"
+   },
+   {
+    "year": 2,
+    "term": "1",
+    "code": "CS350"
+   },
+   {
+    "year": 2,
+    "term": "1",
+    "code": "GE105"
+   },
+   {
+    "year": 2,
+    "term": "2",
+    "code": "CS250"
+   },
+   {
+    "year": 2,
+    "term": "2",
+    "code": "CS320"
+   },
+   {
+    "year": 2,
+    "term": "2",
+    "code": "CS413"
+   },
+   {
+    "year": 2,
+    "term": "2",
+    "code": "CS403"
+   },
+   {
+    "year": 2,
+    "term": "2",
+    "code": "CS454"
+   },
+   {
+    "year": 3,
+    "term": "1",
+    "code": "CS430"
+   },
+   {
+    "year": 3,
+    "term": "1",
+    "code": "CS448"
+   },
+   {
+    "year": 3,
+    "term": "1",
+    "code": "EN103"
+   },
+   {
+    "year": 3,
+    "term": "1",
+    "code": "ELEC1"
+   },
+   {
+    "year": 3,
+    "term": "1",
+    "code": "CS422"
+   },
+   {
+    "year": 3,
+    "term": "1",
+    "code": "CS441"
+   },
+   {
+    "year": 3,
+    "term": "2",
+    "code": "CS423"
+   },
+   {
+    "year": 3,
+    "term": "2",
+    "code": "IT359"
+   },
+   {
+    "year": 3,
+    "term": "2",
+    "code": "CS460"
+   },
+   {
+    "year": 3,
+    "term": "2",
+    "code": "CS410"
+   },
+   {
+    "year": 3,
+    "term": "2",
+    "code": "CS462"
+   },
+   {
+    "year": 3,
+    "term": "2",
+    "code": "ELEC2"
+   },
+   {
+    "year": 3,
+    "term": "2",
+    "code": "CS497"
+   },
+   {
+    "year": 4,
+    "term": "1",
+    "code": "CS461"
+   },
+   {
+    "year": 4,
+    "term": "1",
+    "code": "ELEC3"
+   },
+   {
+    "year": 4,
+    "term": "1",
+    "code": "IT358"
+   },
+   {
+    "year": 4,
+    "term": "1",
+    "code": "CS498"
+   },
+   {
+    "year": 4,
+    "term": "1",
+    "code": "ELEC4"
+   },
+   {
+    "year": 4,
+    "term": "2",
+    "code": "ELEC5"
+   },
+   {
+    "year": 4,
+    "term": "2",
+    "code": "ELEC6"
+   },
+   {
+    "year": 4,
+    "term": "2",
+    "code": "FREE1"
+   },
+   {
+    "year": 4,
+    "term": "2",
+    "code": "FREE2"
+   }
+  ],
+  "12C": [
+   {
+    "year": 1,
+    "term": "1/2",
+    "code": "GE101"
+   },
+   {
+    "year": 1,
+    "term": "1/2",
+    "code": "GE102"
+   },
+   {
+    "year": 1,
+    "term": "1/2",
+    "code": "GE103"
+   },
+   {
+    "year": 1,
+    "term": "1/2",
+    "code": "CS310"
+   },
+   {
+    "year": 1,
+    "term": "1/2",
+    "code": "EN101"
+   },
+   {
+    "year": 1,
+    "term": "1/2",
+    "code": "IT446"
+   },
+   {
+    "year": 1,
+    "term": "2",
+    "code": "GE104"
+   },
+   {
+    "year": 1,
+    "term": "2",
+    "code": "GE106"
+   },
+   {
+    "year": 1,
+    "term": "2",
+    "code": "GE107"
+   },
+   {
+    "year": 1,
+    "term": "2",
+    "code": "ST207"
+   },
+   {
+    "year": 1,
+    "term": "2",
+    "code": "CS101"
+   },
+   {
+    "year": 1,
+    "term": "2",
+    "code": "CS311"
+   },
+   {
+    "year": 1,
+    "term": "S",
+    "code": "CS100"
+   },
+   {
+    "year": 2,
+    "term": "1",
+    "code": "CS318"
+   },
+   {
+    "year": 2,
+    "term": "1",
+    "code": "IT494"
+   },
+   {
+    "year": 2,
+    "term": "1",
+    "code": "CS436"
+   },
+   {
+    "year": 2,
+    "term": "1",
+    "code": "EN102"
+   },
+   {
+    "year": 2,
+    "term": "1",
+    "code": "CS350"
+   },
+   {
+    "year": 2,
+    "term": "1",
+    "code": "GE105"
+   },
+   {
+    "year": 2,
+    "term": "2",
+    "code": "CS250"
+   },
+   {
+    "year": 2,
+    "term": "2",
+    "code": "CS320"
+   },
+   {
+    "year": 2,
+    "term": "2",
+    "code": "CS413"
+   },
+   {
+    "year": 2,
+    "term": "2",
+    "code": "CS403"
+   },
+   {
+    "year": 2,
+    "term": "2",
+    "code": "CS454"
+   },
+   {
+    "year": 2,
+    "term": "S",
+    "code": "FREE1"
+   },
+   {
+    "year": 2,
+    "term": "S",
+    "code": "FREE2"
+   },
+   {
+    "year": 3,
+    "term": "1",
+    "code": "CS430"
+   },
+   {
+    "year": 3,
+    "term": "1",
+    "code": "CS448"
+   },
+   {
+    "year": 3,
+    "term": "1",
+    "code": "EN103"
+   },
+   {
+    "year": 3,
+    "term": "1",
+    "code": "ELEC1"
+   },
+   {
+    "year": 3,
+    "term": "1",
+    "code": "CS422"
+   },
+   {
+    "year": 3,
+    "term": "1",
+    "code": "CS441"
+   },
+   {
+    "year": 3,
+    "term": "2",
+    "code": "CS423"
+   },
+   {
+    "year": 3,
+    "term": "2",
+    "code": "IT359"
+   },
+   {
+    "year": 3,
+    "term": "2",
+    "code": "CS460"
+   },
+   {
+    "year": 3,
+    "term": "2",
+    "code": "CS410"
+   },
+   {
+    "year": 3,
+    "term": "2",
+    "code": "CS462"
+   },
+   {
+    "year": 3,
+    "term": "2",
+    "code": "ELEC2"
+   },
+   {
+    "year": 3,
+    "term": "2",
+    "code": "CS497"
+   },
+   {
+    "year": 4,
+    "term": "1",
+    "code": "CS461"
+   },
+   {
+    "year": 4,
+    "term": "1",
+    "code": "ELEC3"
+   },
+   {
+    "year": 4,
+    "term": "1",
+    "code": "IT358"
+   },
+   {
+    "year": 4,
+    "term": "1",
+    "code": "CS498"
+   },
+   {
+    "year": 4,
+    "term": "1",
+    "code": "CO301"
+   },
+   {
+    "year": 4,
+    "term": "2",
+    "code": "CS390"
+   }
+  ],
+  "2N": [
+   {
+    "year": 1,
+    "term": "2",
+    "code": "GE104"
+   },
+   {
+    "year": 1,
+    "term": "2",
+    "code": "GE106"
+   },
+   {
+    "year": 1,
+    "term": "2",
+    "code": "GE107"
+   },
+   {
+    "year": 1,
+    "term": "2",
+    "code": "ST207"
+   },
+   {
+    "year": 1,
+    "term": "2",
+    "code": "CS101"
+   },
+   {
+    "year": 1,
+    "term": "2",
+    "code": "CS310"
+   },
+   {
+    "year": 1,
+    "term": "S",
+    "code": "CS100"
+   },
+   {
+    "year": 1,
+    "term": "S",
+    "code": "GE101"
+   },
+   {
+    "year": 2,
+    "term": "1",
+    "code": "CS318"
+   },
+   {
+    "year": 2,
+    "term": "1",
+    "code": "IT494"
+   },
+   {
+    "year": 2,
+    "term": "1",
+    "code": "CS436"
+   },
+   {
+    "year": 2,
+    "term": "1",
+    "code": "EN102"
+   },
+   {
+    "year": 2,
+    "term": "1",
+    "code": "IT446"
+   },
+   {
+    "year": 2,
+    "term": "2",
+    "code": "CS250"
+   },
+   {
+    "year": 2,
+    "term": "2",
+    "code": "CS320"
+   },
+   {
+    "year": 2,
+    "term": "2",
+    "code": "CS413"
+   },
+   {
+    "year": 2,
+    "term": "2",
+    "code": "CS403"
+   },
+   {
+    "year": 2,
+    "term": "2",
+    "code": "CS454"
+   },
+   {
+    "year": 2,
+    "term": "2",
+    "code": "CS311"
+   },
+   {
+    "year": 2,
+    "term": "S",
+    "code": "EN101"
+   },
+   {
+    "year": 2,
+    "term": "S",
+    "code": "GE102"
+   },
+   {
+    "year": 2,
+    "term": "S",
+    "code": "GE103"
+   },
+   {
+    "year": 3,
+    "term": "1",
+    "code": "CS430"
+   },
+   {
+    "year": 3,
+    "term": "1",
+    "code": "CS448"
+   },
+   {
+    "year": 3,
+    "term": "1",
+    "code": "EN103"
+   },
+   {
+    "year": 3,
+    "term": "1",
+    "code": "ELEC1"
+   },
+   {
+    "year": 3,
+    "term": "1",
+    "code": "CS350"
+   },
+   {
+    "year": 3,
+    "term": "1",
+    "code": "GE105"
+   },
+   {
+    "year": 3,
+    "term": "2",
+    "code": "CS423"
+   },
+   {
+    "year": 3,
+    "term": "2",
+    "code": "IT359"
+   },
+   {
+    "year": 3,
+    "term": "2",
+    "code": "CS460"
+   },
+   {
+    "year": 3,
+    "term": "2",
+    "code": "CS410"
+   },
+   {
+    "year": 3,
+    "term": "2",
+    "code": "CS462"
+   },
+   {
+    "year": 3,
+    "term": "2",
+    "code": "ELEC2"
+   },
+   {
+    "year": 4,
+    "term": "1",
+    "code": "CS461"
+   },
+   {
+    "year": 4,
+    "term": "1",
+    "code": "ELEC3"
+   },
+   {
+    "year": 4,
+    "term": "1",
+    "code": "IT358"
+   },
+   {
+    "year": 4,
+    "term": "1",
+    "code": "ELEC4"
+   },
+   {
+    "year": 4,
+    "term": "1",
+    "code": "CS497"
+   },
+   {
+    "year": 4,
+    "term": "1",
+    "code": "CS441"
+   },
+   {
+    "year": 4,
+    "term": "1",
+    "code": "CS422"
+   },
+   {
+    "year": 4,
+    "term": "2",
+    "code": "ELEC5"
+   },
+   {
+    "year": 4,
+    "term": "2",
+    "code": "ELEC6"
+   },
+   {
+    "year": 4,
+    "term": "2",
+    "code": "FREE1"
+   },
+   {
+    "year": 4,
+    "term": "2",
+    "code": "FREE2"
+   },
+   {
+    "year": 4,
+    "term": "2",
+    "code": "CS498"
+   }
+  ],
+  "2C": [
+   {
+    "year": 1,
+    "term": "2",
+    "code": "GE104"
+   },
+   {
+    "year": 1,
+    "term": "2",
+    "code": "GE106"
+   },
+   {
+    "year": 1,
+    "term": "2",
+    "code": "GE107"
+   },
+   {
+    "year": 1,
+    "term": "2",
+    "code": "ST207"
+   },
+   {
+    "year": 1,
+    "term": "2",
+    "code": "CS101"
+   },
+   {
+    "year": 1,
+    "term": "2",
+    "code": "CS310"
+   },
+   {
+    "year": 1,
+    "term": "S",
+    "code": "CS100"
+   },
+   {
+    "year": 1,
+    "term": "S",
+    "code": "GE101"
+   },
+   {
+    "year": 2,
+    "term": "1",
+    "code": "CS318"
+   },
+   {
+    "year": 2,
+    "term": "1",
+    "code": "IT494"
+   },
+   {
+    "year": 2,
+    "term": "1",
+    "code": "CS436"
+   },
+   {
+    "year": 2,
+    "term": "1",
+    "code": "EN102"
+   },
+   {
+    "year": 2,
+    "term": "1",
+    "code": "IT446"
+   },
+   {
+    "year": 2,
+    "term": "2",
+    "code": "CS250"
+   },
+   {
+    "year": 2,
+    "term": "2",
+    "code": "CS320"
+   },
+   {
+    "year": 2,
+    "term": "2",
+    "code": "CS413"
+   },
+   {
+    "year": 2,
+    "term": "2",
+    "code": "CS403"
+   },
+   {
+    "year": 2,
+    "term": "2",
+    "code": "CS454"
+   },
+   {
+    "year": 2,
+    "term": "2",
+    "code": "CS311"
+   },
+   {
+    "year": 2,
+    "term": "S",
+    "code": "EN101"
+   },
+   {
+    "year": 2,
+    "term": "S",
+    "code": "GE102"
+   },
+   {
+    "year": 2,
+    "term": "S",
+    "code": "GE103"
+   },
+   {
+    "year": 3,
+    "term": "1",
+    "code": "CS430"
+   },
+   {
+    "year": 3,
+    "term": "1",
+    "code": "CS448"
+   },
+   {
+    "year": 3,
+    "term": "1",
+    "code": "EN103"
+   },
+   {
+    "year": 3,
+    "term": "1",
+    "code": "ELEC1"
+   },
+   {
+    "year": 3,
+    "term": "1",
+    "code": "CS350"
+   },
+   {
+    "year": 3,
+    "term": "1",
+    "code": "GE105"
+   },
+   {
+    "year": 3,
+    "term": "2",
+    "code": "CS423"
+   },
+   {
+    "year": 3,
+    "term": "2",
+    "code": "IT359"
+   },
+   {
+    "year": 3,
+    "term": "2",
+    "code": "CS460"
+   },
+   {
+    "year": 3,
+    "term": "2",
+    "code": "CS410"
+   },
+   {
+    "year": 3,
+    "term": "2",
+    "code": "CS462"
+   },
+   {
+    "year": 3,
+    "term": "2",
+    "code": "ELEC2"
+   },
+   {
+    "year": 4,
+    "term": "1",
+    "code": "CS461"
+   },
+   {
+    "year": 4,
+    "term": "1",
+    "code": "ELEC3"
+   },
+   {
+    "year": 4,
+    "term": "1",
+    "code": "IT358"
+   },
+   {
+    "year": 4,
+    "term": "1",
+    "code": "CS497"
+   },
+   {
+    "year": 4,
+    "term": "1",
+    "code": "CS441"
+   },
+   {
+    "year": 4,
+    "term": "1",
+    "code": "CS422"
+   },
+   {
+    "year": 4,
+    "term": "2",
+    "code": "FREE1"
+   },
+   {
+    "year": 4,
+    "term": "2",
+    "code": "FREE2"
+   },
+   {
+    "year": 4,
+    "term": "2",
+    "code": "CO301"
+   },
+   {
+    "year": 4,
+    "term": "2",
+    "code": "CS498"
+   },
+   {
+    "year": 4,
+    "term": "S",
+    "code": "CS390"
+   }
+  ]
+ }
+}
