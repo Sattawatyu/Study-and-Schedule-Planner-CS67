@@ -15,7 +15,7 @@
 |---|---|
 | ![](docs/images/cs_welcome.png) | ![](docs/images/cs_overview.png) |
 
-> อยากใช้กับมหาวิทยาลัย/สาขาอื่น ดู [**StudyPath**](https://github.com/Sattawatyu/Universal-Study-Planner-for-University-in-thai-): อัปโหลด PDF หลักสูตรได้ทุกที่ สแกนตารางเรียนจากรูปได้
+> อยากใช้กับมหาวิทยาลัย/สาขาอื่น ดู [**StudyPath**](https://github.com/Sattawatyu/Studypath-University-planner-for-TH-students): อัปโหลด PDF หลักสูตรได้ทุกที่ สแกนตารางเรียนจากรูปได้
 
 ## ทำอะไรได้บ้าง
 
@@ -60,4 +60,4 @@ build_data.py        สคริปต์ที่สร้าง curriculum_cs
 
 - ข้อมูลหลักสูตรถอดมาจากเล่มหลักสูตรปีการศึกษา 2567 ของคณะเทคโนโลยีสารสนเทศและนวัตกรรม ก่อนลงทะเบียนควรตรวจกับเล่มจริงหรืออาจารย์ที่ปรึกษาทุกครั้ง
 - ถ้าลงวิชาซ้ำ เลือกวิธีคิด GPAX ได้ที่แถบด้านซ้าย (นับทุกครั้ง หรือนับเฉพาะครั้งล่าสุด) ให้ตรงตามระเบียบมหาวิทยาลัย
-- ถ้าจะใช้กับมหาวิทยาลัยหรือสาขาอื่น ดู [Universal Study Planner](https://github.com/Sattawatyu/Universal-Study-Planner-for-University-in-thai-)
+- ถ้าจะใช้กับมหาวิทยาลัยหรือสาขาอื่น ดู [Universal Study Planner](https://github.com/Sattawatyu/Studypath-University-planner-for-TH-students)
